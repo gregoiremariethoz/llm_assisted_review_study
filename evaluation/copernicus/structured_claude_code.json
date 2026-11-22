@@ -1,0 +1,127 @@
+{
+ "pairs": 48,
+ "papers": 96,
+ "evidence_found": 2878,
+ "evidence_quoted": 2880,
+ "auroc": {
+  "P2 rule, Claude": {
+   "auroc": 0.682,
+   "ci": [
+    0.592,
+    0.769
+   ]
+  },
+  "P2 rule, Mistral": {
+   "auroc": 0.56,
+   "ci": [
+    0.468,
+    0.653
+   ]
+  },
+  "P2 final judgement, Claude": {
+   "auroc": 0.674,
+   "ci": [
+    0.588,
+    0.758
+   ]
+  },
+  "P2 final judgement, Mistral": {
+   "auroc": 0.486,
+   "ci": [
+    0.395,
+    0.581
+   ]
+  }
+ },
+ "differences": {
+  "P2 rule, Claude minus P2 rule, Mistral": {
+   "difference": 0.122,
+   "ci": [
+    0.04,
+    0.201
+   ]
+  },
+  "P2 final judgement, Claude minus P2 final judgement, Mistral": {
+   "difference": 0.188,
+   "ci": [
+    0.094,
+    0.281
+   ]
+  },
+  "P2 rule, Claude minus J3, Claude": {
+   "difference": -0.062,
+   "ci": [
+    -0.126,
+    0.008
+   ]
+  },
+  "P2 rule, Claude minus Referees, mean of a paper's reports": {
+   "difference": -0.186,
+   "ci": [
+    -0.282,
+    -0.081
+   ]
+  },
+  "P2 final judgement, Claude minus J3, Claude": {
+   "difference": -0.069,
+   "ci": [
+    -0.147,
+    0.009
+   ]
+  },
+  "P2 final judgement, Claude minus Referees, mean of a paper's reports": {
+   "difference": -0.193,
+   "ci": [
+    -0.294,
+    -0.087
+   ]
+  }
+ },
+ "same_pairs": {
+  "J3, Claude": {
+   "auroc": 0.743,
+   "ci": [
+    0.651,
+    0.823
+   ]
+  },
+  "Referees, mean of a paper's reports": {
+   "auroc": 0.867,
+   "ci": [
+    0.8,
+    0.931
+   ]
+  },
+  "Referees, one report": {
+   "auroc": 0.735,
+   "ci": [
+    0.666,
+    0.804
+   ]
+  }
+ },
+ "fatal_problem": {
+  "Claude": {
+   "rejected": 37,
+   "accepted": 33
+  },
+  "Mistral": {
+   "rejected": 9,
+   "accepted": 10
+  }
+ },
+ "mean_percentile": {
+  "Claude": {
+   "rejected": 15.1,
+   "accepted": 20.3
+  },
+  "Mistral": {
+   "rejected": 53.7,
+   "accepted": 56.4
+  }
+ },
+ "recommendations": {
+  "reject": 71,
+  "major revision": 25
+ }
+}

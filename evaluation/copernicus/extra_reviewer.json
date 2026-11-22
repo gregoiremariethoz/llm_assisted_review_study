@@ -1,0 +1,184 @@
+{
+ "pairs": 100,
+ "papers": 200,
+ "reports": 436,
+ "claude_recommendations": {
+  "reject": 94,
+  "major revision": 106,
+  "minor revision": 0,
+  "accept": 0
+ },
+ "referee_recommendations": {
+  "reject": 76,
+  "major revision": 214,
+  "minor revision": 138,
+  "accept": 8
+ },
+ "auroc": {
+  "referees": {
+   "auroc": 0.856,
+   "ci": [
+    0.8,
+    0.904
+   ]
+  },
+  "referees + Claude": {
+   "auroc": 0.865,
+   "ci": [
+    0.811,
+    0.912
+   ]
+  },
+  "referees + Mistral": {
+   "auroc": 0.852,
+   "ci": [
+    0.796,
+    0.902
+   ]
+  },
+  "Claude alone": {
+   "auroc": 0.67,
+   "ci": [
+    0.61,
+    0.725
+   ]
+  }
+ },
+ "differences": {
+  "referees + Claude minus referees": {
+   "difference": 0.009,
+   "ci": [
+    -0.017,
+    0.037
+   ]
+  },
+  "referees + Mistral minus referees": {
+   "difference": -0.004,
+   "ci": [
+    -0.024,
+    0.015
+   ]
+  }
+ },
+ "rules": {
+  "any opinion is reject": {
+   "referees": {
+    "flagged_rejected": 0.55,
+    "flagged_accepted": 0.07,
+    "balanced_accuracy": 0.74
+   },
+   "referees + Claude": {
+    "flagged_rejected": 0.81,
+    "flagged_accepted": 0.34,
+    "balanced_accuracy": 0.735,
+    "flips": {
+     "rejected_newly_flagged": 26,
+     "rejected_unflagged": 0,
+     "accepted_newly_flagged": 27,
+     "accepted_unflagged": 0
+    }
+   },
+   "referees + Mistral": {
+    "flagged_rejected": 0.55,
+    "flagged_accepted": 0.07,
+    "balanced_accuracy": 0.74,
+    "flips": {
+     "rejected_newly_flagged": 0,
+     "rejected_unflagged": 0,
+     "accepted_newly_flagged": 0,
+     "accepted_unflagged": 0
+    }
+   }
+  },
+  "mean of opinions below major revision": {
+   "referees": {
+    "flagged_rejected": 0.44,
+    "flagged_accepted": 0.04,
+    "balanced_accuracy": 0.7
+   },
+   "referees + Claude": {
+    "flagged_rejected": 0.69,
+    "flagged_accepted": 0.13,
+    "balanced_accuracy": 0.78,
+    "flips": {
+     "rejected_newly_flagged": 25,
+     "rejected_unflagged": 0,
+     "accepted_newly_flagged": 9,
+     "accepted_unflagged": 0
+    }
+   },
+   "referees + Mistral": {
+    "flagged_rejected": 0.4,
+    "flagged_accepted": 0.03,
+    "balanced_accuracy": 0.685,
+    "flips": {
+     "rejected_newly_flagged": 0,
+     "rejected_unflagged": 4,
+     "accepted_newly_flagged": 0,
+     "accepted_unflagged": 1
+    }
+   }
+  },
+  "majority of opinions is reject": {
+   "referees": {
+    "flagged_rejected": 0.13,
+    "flagged_accepted": 0.0,
+    "balanced_accuracy": 0.565
+   },
+   "referees + Claude": {
+    "flagged_rejected": 0.33,
+    "flagged_accepted": 0.02,
+    "balanced_accuracy": 0.655,
+    "flips": {
+     "rejected_newly_flagged": 21,
+     "rejected_unflagged": 1,
+     "accepted_newly_flagged": 2,
+     "accepted_unflagged": 0
+    }
+   },
+   "referees + Mistral": {
+    "flagged_rejected": 0.09,
+    "flagged_accepted": 0.0,
+    "balanced_accuracy": 0.545,
+    "flips": {
+     "rejected_newly_flagged": 0,
+     "rejected_unflagged": 4,
+     "accepted_newly_flagged": 0,
+     "accepted_unflagged": 0
+    }
+   }
+  }
+ },
+ "split_referees": {
+  "rejected": {
+   "papers": 45,
+   "claude_reject": 28
+  },
+  "accepted": {
+   "papers": 7,
+   "claude_reject": 3
+  }
+ },
+ "single_referee": {
+  "rejected": {
+   "papers": 11,
+   "claude_agrees": 5,
+   "claude_harsher": 6
+  },
+  "accepted": {
+   "papers": 5,
+   "claude_agrees": 0,
+   "claude_harsher": 5
+  }
+ },
+ "no_referee_reject": {
+  "rejected": {
+   "papers": 45,
+   "claude_reject": 26
+  },
+  "accepted": {
+   "papers": 93,
+   "claude_reject": 27
+  }
+ }
+}

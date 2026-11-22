@@ -1,0 +1,86 @@
+{
+ "papers": 100,
+ "objections": 579,
+ "objection_kinds": {
+  "novelty_or_significance": 86,
+  "method_or_derivation_error": 89,
+  "assumptions": 87,
+  "data": 74,
+  "generalisation_or_scope": 49,
+  "uncertainty_or_statistics": 51,
+  "validation_or_evaluation": 92,
+  "presentation": 51
+ },
+ "per_llm": {
+  "Mistral Large 3": {
+   "concerns": 501,
+   "objections_found_specific": 109,
+   "objections_found_general": 136,
+   "concerns_matched_specific": 112,
+   "concerns_matched_general": 151,
+   "recall_specific": 0.188,
+   "recall_specific_ci": [
+    0.157,
+    0.218
+   ],
+   "recall_specific_or_general": 0.423,
+   "recall_specific_or_general_ci": [
+    0.389,
+    0.456
+   ],
+   "precision_specific": 0.224,
+   "precision_specific_ci": [
+    0.186,
+    0.262
+   ],
+   "precision_specific_or_general": 0.525,
+   "precision_specific_or_general_ci": [
+    0.478,
+    0.576
+   ],
+   "papers_with_a_specific_match": 70
+  },
+  "Claude Opus 5.5": {
+   "concerns": 500,
+   "objections_found_specific": 272,
+   "objections_found_general": 147,
+   "concerns_matched_specific": 232,
+   "concerns_matched_general": 108,
+   "recall_specific": 0.47,
+   "recall_specific_ci": [
+    0.425,
+    0.514
+   ],
+   "recall_specific_or_general": 0.724,
+   "recall_specific_or_general_ci": [
+    0.687,
+    0.759
+   ],
+   "precision_specific": 0.464,
+   "precision_specific_ci": [
+    0.416,
+    0.508
+   ],
+   "precision_specific_or_general": 0.68,
+   "precision_specific_or_general_ci": [
+    0.64,
+    0.72
+   ],
+   "papers_with_a_specific_match": 92
+  }
+ },
+ "difference_recall_specific": {
+  "difference": 0.282,
+  "ci": [
+   0.234,
+   0.329
+  ]
+ },
+ "difference_precision_specific": {
+  "difference": 0.24,
+  "ci": [
+   0.187,
+   0.294
+  ]
+ }
+}

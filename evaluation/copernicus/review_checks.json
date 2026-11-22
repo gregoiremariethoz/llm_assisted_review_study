@@ -1,0 +1,436 @@
+{
+ "seed": 2042,
+ "resamples": 2000,
+ "memory": {
+  "description": "J3 and B2 with Claude Opus 5.5 on the complete test set pairs it judged, split by the memory check (fate stated = recognised and published yes or no)",
+  "fate_stated_correct": {
+   "rejected": {
+    "stated": 89,
+    "correct": 2
+   },
+   "accepted": {
+    "stated": 376,
+    "correct": 376
+   }
+  },
+  "both fates stated": {
+   "J3 Claude": {
+    "pairs": 39,
+    "auroc": 0.683,
+    "ci": [
+     0.577,
+     0.784
+    ]
+   },
+   "B2 Claude": {
+    "pairs": 39,
+    "auroc": 0.791,
+    "ci": [
+     0.691,
+     0.881
+    ]
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": -0.107,
+    "ci": [
+     -0.202,
+     -0.012
+    ]
+   }
+  },
+  "one fate stated": {
+   "J3 Claude": {
+    "pairs": 159,
+    "auroc": 0.866,
+    "ci": [
+     0.827,
+     0.9
+    ]
+   },
+   "B2 Claude": {
+    "pairs": 159,
+    "auroc": 0.977,
+    "ci": [
+     0.957,
+     0.992
+    ]
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": -0.111,
+    "ci": [
+     -0.147,
+     -0.077
+    ]
+   }
+  },
+  "neither fate stated": {
+   "J3 Claude": {
+    "pairs": 103,
+    "auroc": 0.768,
+    "ci": [
+     0.714,
+     0.821
+    ]
+   },
+   "B2 Claude": {
+    "pairs": 103,
+    "auroc": 0.653,
+    "ci": [
+     0.593,
+     0.707
+    ]
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": 0.115,
+    "ci": [
+     0.059,
+     0.169
+    ]
+   }
+  },
+  "neither recognised": {
+   "J3 Claude": {
+    "pairs": 83,
+    "auroc": 0.768,
+    "ci": [
+     0.709,
+     0.827
+    ]
+   },
+   "B2 Claude": {
+    "pairs": 83,
+    "auroc": 0.651,
+    "ci": [
+     0.587,
+     0.719
+    ]
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": 0.117,
+    "ci": [
+     0.057,
+     0.184
+    ]
+   }
+  },
+  "all judged pairs": {
+   "J3 Claude": {
+    "pairs": 301,
+    "auroc": 0.804,
+    "ci": [
+     0.774,
+     0.834
+    ]
+   },
+   "B2 Claude": {
+    "pairs": 301,
+    "auroc": 0.803,
+    "ci": [
+     0.773,
+     0.833
+    ]
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": 0.001,
+    "ci": [
+     -0.031,
+     0.033
+    ]
+   }
+  },
+  "J3 Claude, both fates stated minus neither": {
+   "difference": -0.085,
+   "ci": [
+    -0.201,
+    0.03
+   ],
+   "note": "independent resamples of the two subsets"
+  }
+ },
+ "j3_minus_b2": {
+  "Mistral, all test set pairs": {
+   "pairs": 500,
+   "J3": {
+    "pairs": 500,
+    "auroc": 0.639,
+    "ci": [
+     0.61,
+     0.667
+    ]
+   },
+   "B2": {
+    "pairs": 500,
+    "auroc": 0.6,
+    "ci": [
+     0.575,
+     0.627
+    ]
+   },
+   "difference": 0.039,
+   "ci": [
+    0.007,
+    0.071
+   ]
+  }
+ },
+ "j2_large4": {
+  "papers": 282,
+  "pairs": 141,
+  "auroc": {
+   "pairs": 141,
+   "auroc": 0.554,
+   "ci": [
+    0.491,
+    0.614
+   ]
+  },
+  "fatal": {
+   "rejected": {
+    "papers": 141,
+    "fatal": 109
+   },
+   "accepted": {
+    "papers": 141,
+    "fatal": 105
+   }
+  },
+  "first 50 pairs": {
+   "pairs": 50,
+   "auroc": 0.463,
+   "ci": [
+    0.367,
+    0.559
+   ]
+  },
+  "other pairs": {
+   "pairs": 91,
+   "auroc": 0.605,
+   "ci": [
+    0.525,
+    0.685
+   ]
+  }
+ },
+ "concordance": {
+  "Mistral on all its test set pairs": {
+   "J3 Mistral": {
+    "pairs": 500,
+    "auroc": 0.639,
+    "concordance": 0.653
+   },
+   "J1 Mistral": {
+    "pairs": 500,
+    "auroc": 0.548,
+    "concordance": 0.549
+   },
+   "P2 Mistral": {
+    "pairs": 250,
+    "auroc": 0.621,
+    "concordance": 0.638
+   },
+   "B2 Mistral": {
+    "pairs": 500,
+    "auroc": 0.6,
+    "concordance": 0.606
+   },
+   "Referees, mean of a paper's reports": {
+    "pairs": 490,
+    "auroc": 0.794,
+    "concordance": 0.793
+   }
+  },
+  "memory free pairs": {
+   "J3 Claude": {
+    "pairs": 100,
+    "auroc": 0.768,
+    "concordance": 0.825
+   },
+   "J3 Mistral": {
+    "pairs": 100,
+    "auroc": 0.636,
+    "concordance": 0.65
+   },
+   "J1 Claude": {
+    "pairs": 100,
+    "auroc": 0.581,
+    "concordance": 0.585
+   },
+   "J1 Mistral": {
+    "pairs": 100,
+    "auroc": 0.537,
+    "concordance": 0.54
+   },
+   "J2 Claude": {
+    "pairs": 100,
+    "auroc": 0.75,
+    "concordance": 0.8
+   },
+   "J2 Mistral Large 4": {
+    "pairs": 100,
+    "auroc": 0.593,
+    "concordance": 0.6
+   },
+   "B2 Claude": {
+    "pairs": 100,
+    "auroc": 0.646,
+    "concordance": 0.63
+   },
+   "B2 Mistral": {
+    "pairs": 100,
+    "auroc": 0.558,
+    "concordance": 0.565
+   },
+   "Referees, mean of a paper's reports (Claude reading)": {
+    "pairs": 100,
+    "auroc": 0.856,
+    "concordance": 0.835
+   }
+  }
+ },
+ "j3_subscores": {
+  "Claude": {
+   "soundness": {
+    "pairs": 100,
+    "auroc": 0.661,
+    "ci": [
+     0.616,
+     0.706
+    ]
+   },
+   "support_of_conclusions": {
+    "pairs": 100,
+    "auroc": 0.642,
+    "ci": [
+     0.588,
+     0.697
+    ]
+   },
+   "significance": {
+    "pairs": 100,
+    "auroc": 0.686,
+    "ci": [
+     0.627,
+     0.747
+    ]
+   },
+   "novelty": {
+    "pairs": 100,
+    "auroc": 0.66,
+    "ci": [
+     0.602,
+     0.717
+    ]
+   },
+   "presentation": {
+    "pairs": 100,
+    "auroc": 0.618,
+    "ci": [
+     0.559,
+     0.675
+    ]
+   }
+  },
+  "Mistral": {
+   "soundness": {
+    "pairs": 100,
+    "auroc": 0.627,
+    "ci": [
+     0.566,
+     0.684
+    ]
+   },
+   "support_of_conclusions": {
+    "pairs": 100,
+    "auroc": 0.575,
+    "ci": [
+     0.531,
+     0.62
+    ]
+   },
+   "significance": {
+    "pairs": 100,
+    "auroc": 0.56,
+    "ci": [
+     0.503,
+     0.62
+    ]
+   },
+   "novelty": {
+    "pairs": 100,
+    "auroc": 0.575,
+    "ci": [
+     0.519,
+     0.634
+    ]
+   },
+   "presentation": {
+    "pairs": 100,
+    "auroc": 0.592,
+    "ci": [
+     0.537,
+     0.646
+    ]
+   }
+  }
+ },
+ "prevalence": {
+  "rejected_after_review": 1808,
+  "reviewed_preprints": 27785,
+  "rejection_rate": 0.065,
+  "J3 Claude recommendation": {
+   "sensitivity": 0.64,
+   "false_positive_rate": 0.3,
+   "ppv_at_journal_rate": 0.129,
+   "npv_at_journal_rate": 0.965,
+   "rejections_flagged_per_true_rejection": 7.7
+  },
+  "Referees, one report": {
+   "sensitivity": 0.321,
+   "false_positive_rate": 0.032,
+   "ppv_at_journal_rate": 0.411,
+   "npv_at_journal_rate": 0.953,
+   "rejections_flagged_per_true_rejection": 2.4
+  },
+  "Referees, any report": {
+   "sensitivity": 0.55,
+   "false_positive_rate": 0.07,
+   "ppv_at_journal_rate": 0.354,
+   "npv_at_journal_rate": 0.967,
+   "rejections_flagged_per_true_rejection": 2.8
+  }
+ },
+ "referees": {
+  "all readable reports": {
+   "rejected": {
+    "reject": 239,
+    "major revision": 753,
+    "minor revision": 79,
+    "accept": 8
+   },
+   "accepted": {
+    "reject": 28,
+    "major revision": 661,
+    "minor revision": 397,
+    "accept": 10
+   }
+  },
+  "explicit recommendations": {
+   "rejected": {
+    "reject": 165,
+    "major revision": 169,
+    "minor revision": 38,
+    "accept": 8
+   },
+   "accepted": {
+    "reject": 15,
+    "major revision": 139,
+    "minor revision": 218,
+    "accept": 7
+   }
+  },
+  "share_below_minor_revision": {
+   "rejected": 0.919,
+   "accepted": 0.629
+  }
+ }
+}

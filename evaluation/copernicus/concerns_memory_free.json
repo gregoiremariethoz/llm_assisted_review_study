@@ -1,0 +1,220 @@
+{
+ "papers": 200,
+ "sampled_per_llm": 200,
+ "concerns": {
+  "Mistral Large 3": {
+   "rejected": {
+    "n": 104,
+    "types": {
+     "assumptions": 23,
+     "method_or_derivation_error": 12,
+     "data": 12,
+     "validation_or_evaluation": 18,
+     "generalisation_or_scope": 16,
+     "uncertainty_or_statistics": 9,
+     "novelty_or_significance": 4,
+     "presentation": 10
+    },
+    "unknown_type": 0,
+    "criteria": {
+     "soundness": 65,
+     "support of conclusions": 25,
+     "significance, novelty": 4,
+     "presentation": 10
+    },
+    "specific": 66
+   },
+   "accepted": {
+    "n": 96,
+    "types": {
+     "assumptions": 18,
+     "method_or_derivation_error": 11,
+     "data": 7,
+     "validation_or_evaluation": 16,
+     "generalisation_or_scope": 19,
+     "uncertainty_or_statistics": 11,
+     "novelty_or_significance": 7,
+     "presentation": 7
+    },
+    "unknown_type": 0,
+    "criteria": {
+     "soundness": 52,
+     "support of conclusions": 30,
+     "significance, novelty": 7,
+     "presentation": 7
+    },
+    "specific": 62
+   }
+  },
+  "Claude Opus 5.5": {
+   "rejected": {
+    "n": 91,
+    "types": {
+     "assumptions": 4,
+     "method_or_derivation_error": 26,
+     "data": 7,
+     "validation_or_evaluation": 12,
+     "generalisation_or_scope": 9,
+     "uncertainty_or_statistics": 8,
+     "novelty_or_significance": 11,
+     "presentation": 14
+    },
+    "unknown_type": 0,
+    "criteria": {
+     "soundness": 49,
+     "support of conclusions": 17,
+     "significance, novelty": 11,
+     "presentation": 14
+    },
+    "specific": 91
+   },
+   "accepted": {
+    "n": 109,
+    "types": {
+     "assumptions": 10,
+     "method_or_derivation_error": 24,
+     "data": 10,
+     "validation_or_evaluation": 13,
+     "generalisation_or_scope": 12,
+     "uncertainty_or_statistics": 12,
+     "novelty_or_significance": 6,
+     "presentation": 22
+    },
+    "unknown_type": 0,
+    "criteria": {
+     "soundness": 57,
+     "support of conclusions": 24,
+     "significance, novelty": 6,
+     "presentation": 22
+    },
+    "specific": 105
+   }
+  }
+ },
+ "scores": {
+  "Mistral Large 3": {
+   "soundness": {
+    "rejected": [
+     3.25,
+     0.0497,
+     100
+    ],
+    "accepted": [
+     3.52,
+     0.05,
+     100
+    ]
+   },
+   "support_of_conclusions": {
+    "rejected": [
+     3.07,
+     0.0381,
+     100
+    ],
+    "accepted": [
+     3.23,
+     0.0421,
+     100
+    ]
+   },
+   "significance": {
+    "rejected": [
+     3.66,
+     0.0514,
+     100
+    ],
+    "accepted": [
+     3.78,
+     0.0438,
+     100
+    ]
+   },
+   "novelty": {
+    "rejected": [
+     3.0,
+     0.0648,
+     100
+    ],
+    "accepted": [
+     3.18,
+     0.0606,
+     100
+    ]
+   },
+   "presentation": {
+    "rejected": [
+     3.34,
+     0.0533,
+     100
+    ],
+    "accepted": [
+     3.54,
+     0.0498,
+     100
+    ]
+   }
+  },
+  "Claude Opus 5.5": {
+   "soundness": {
+    "rejected": [
+     1.75,
+     0.0497,
+     100
+    ],
+    "accepted": [
+     2.12,
+     0.0475,
+     100
+    ]
+   },
+   "support_of_conclusions": {
+    "rejected": [
+     1.69,
+     0.0484,
+     100
+    ],
+    "accepted": [
+     2.02,
+     0.0529,
+     100
+    ]
+   },
+   "significance": {
+    "rejected": [
+     2.2,
+     0.051,
+     100
+    ],
+    "accepted": [
+     2.63,
+     0.0577,
+     100
+    ]
+   },
+   "novelty": {
+    "rejected": [
+     1.95,
+     0.0589,
+     100
+    ],
+    "accepted": [
+     2.36,
+     0.0671,
+     100
+    ]
+   },
+   "presentation": {
+    "rejected": [
+     1.8,
+     0.0529,
+     100
+    ],
+    "accepted": [
+     2.08,
+     0.056,
+     100
+    ]
+   }
+  }
+ }
+}

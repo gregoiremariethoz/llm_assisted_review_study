@@ -1,0 +1,243 @@
+{
+ "model": "claude-fable-5-1",
+ "effort": "high (the default of Fable 5.1; Opus 5.5 ran at its default, medium)",
+ "spend": {
+  "probe": {
+   "results": 200,
+   "input_tokens": 138697,
+   "output_tokens": 75831,
+   "usd": 2.589
+  },
+  "j3": {
+   "results": 76,
+   "input_tokens": 1158654,
+   "output_tokens": 150973,
+   "usd": 9.568
+  },
+  "usd": 12.157
+ },
+ "memory": {
+  "papers": 200,
+  "recognised": 122,
+  "fate_stated": {
+   "rejected": 18,
+   "accepted": 56
+  },
+  "fate_correct": 60,
+  "pairs_with_no_fate_stated": 38,
+  "pairs": 100,
+  "b2_auroc_200_papers": 0.792
+ },
+ "pairs_judged": 38,
+ "pairs_with_reports": 38,
+ "auroc": {
+  "J3 Fable 5.1": {
+   "auroc": 0.841,
+   "ci": [
+    0.75,
+    0.923
+   ]
+  },
+  "J3 Opus 5.5": {
+   "auroc": 0.825,
+   "ci": [
+    0.729,
+    0.905
+   ]
+  },
+  "J3 Mistral Large 3": {
+   "auroc": 0.708,
+   "ci": [
+    0.611,
+    0.801
+   ]
+  },
+  "B2 Fable 5.1": {
+   "auroc": 0.663,
+   "ci": [
+    0.529,
+    0.785
+   ]
+  },
+  "Referees, mean of a paper's reports": {
+   "auroc": 0.852,
+   "ci": [
+    0.77,
+    0.92
+   ]
+  },
+  "Referees, one report": {
+   "auroc": 0.757,
+   "ci": [
+    0.69,
+    0.823
+   ]
+  }
+ },
+ "differences": {
+  "J3 Fable 5.1 minus J3 Opus 5.5": {
+   "difference": 0.016,
+   "ci": [
+    -0.06,
+    0.097
+   ]
+  },
+  "J3 Fable 5.1 minus J3 Mistral Large 3": {
+   "difference": 0.133,
+   "ci": [
+    0.019,
+    0.243
+   ]
+  },
+  "J3 Fable 5.1 minus B2 Fable 5.1": {
+   "difference": 0.178,
+   "ci": [
+    0.039,
+    0.326
+   ]
+  },
+  "J3 Fable 5.1 minus Referees, mean of a paper's reports": {
+   "difference": -0.011,
+   "ci": [
+    -0.125,
+    0.104
+   ]
+  },
+  "J3 Fable 5.1 minus Referees, one report": {
+   "difference": 0.084,
+   "ci": [
+    -0.031,
+    0.195
+   ]
+  }
+ },
+ "recommendations": {
+  "Fable 5.1": {
+   "reject": 28,
+   "major revision": 48,
+   "minor revision": 0,
+   "accept": 0
+  },
+  "Opus 5.5": {
+   "reject": 48,
+   "major revision": 28,
+   "minor revision": 0,
+   "accept": 0
+  },
+  "Mistral Large 3": {
+   "reject": 0,
+   "major revision": 72,
+   "minor revision": 4,
+   "accept": 0
+  }
+ },
+ "agreement_with_referees": {
+  "Fable 5.1": 0.199,
+  "Opus 5.5": 0.3,
+  "Mistral Large 3": -0.035,
+  "two referees": 0.325
+ },
+ "test_set": {
+  "memory": {
+   "papers": 1000,
+   "recognised": 718,
+   "fate_stated": {
+    "rejected": 123,
+    "accepted": 418
+   },
+   "fate_correct": 467,
+   "pairs_with_no_fate_stated": 60,
+   "pairs": 500
+  },
+  "referees": "referees_large.json, the original reading of every report (the block above uses the reread reports of the 200 papers)",
+  "pairs_judged": 60,
+  "pairs_with_reports": 58,
+  "auroc": {
+   "J3 Fable 5.1": {
+    "auroc": 0.81,
+    "ci": [
+     0.735,
+     0.881
+    ]
+   },
+   "J3 Mistral Large 3": {
+    "auroc": 0.684,
+    "ci": [
+     0.607,
+     0.76
+    ]
+   },
+   "B2 Fable 5.1": {
+    "auroc": 0.666,
+    "ci": [
+     0.57,
+     0.754
+    ]
+   },
+   "Referees, mean of a paper's reports": {
+    "auroc": 0.802,
+    "ci": [
+     0.728,
+     0.869
+    ]
+   },
+   "Referees, one report": {
+    "auroc": 0.69,
+    "ci": [
+     0.632,
+     0.747
+    ]
+   }
+  },
+  "differences": {
+   "J3 Fable 5.1 minus J3 Mistral Large 3": {
+    "difference": 0.126,
+    "ci": [
+     0.036,
+     0.214
+    ]
+   },
+   "J3 Fable 5.1 minus B2 Fable 5.1": {
+    "difference": 0.145,
+    "ci": [
+     0.045,
+     0.249
+    ]
+   },
+   "J3 Fable 5.1 minus Referees, mean of a paper's reports": {
+    "difference": 0.008,
+    "ci": [
+     -0.089,
+     0.108
+    ]
+   },
+   "J3 Fable 5.1 minus Referees, one report": {
+    "difference": 0.12,
+    "ci": [
+     0.027,
+     0.207
+    ]
+   }
+  },
+  "recommendations": {
+   "Fable 5.1": {
+    "reject": 37,
+    "major revision": 82,
+    "minor revision": 1,
+    "accept": 0
+   },
+   "Mistral Large 3": {
+    "reject": 0,
+    "major revision": 108,
+    "minor revision": 12,
+    "accept": 0
+   }
+  },
+  "agreement_with_referees": {
+   "Fable 5.1": 0.14,
+   "Mistral Large 3": 0.026,
+   "two referees": 0.194
+  },
+  "pairs_outside_the_opus_set": 22
+ }
+}

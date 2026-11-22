@@ -1,0 +1,571 @@
+{
+ "recognition": {
+  "checked": 499,
+  "recognised": 308,
+  "fate_stated": 238,
+  "fate_correct": 193,
+  "fate_stated_by_group": {
+   "accepted": 192,
+   "rejected": 46
+  },
+  "published_yes_by_group": {
+   "accepted": 192,
+   "rejected": 45
+  }
+ },
+ "methods": {
+  "S1": {
+   "pairs": 50,
+   "mistral": 0.568,
+   "mistral_ci": [
+    0.447,
+    0.69
+   ],
+   "claude": 0.532,
+   "claude_ci": [
+    0.431,
+    0.633
+   ],
+   "difference": -0.036,
+   "difference_ci": [
+    -0.176,
+    0.104
+   ],
+   "share_claude_not_better": 0.682,
+   "without_fate_stated": {
+    "pairs": 13,
+    "mistral": 0.583,
+    "mistral_ci": [
+     0.388,
+     0.772
+    ],
+    "claude": 0.53,
+    "claude_ci": [
+     0.358,
+     0.704
+    ],
+    "difference": -0.053,
+    "difference_ci": [
+     -0.296,
+     0.172
+    ],
+    "share_claude_not_better": 0.684
+   },
+   "without_recognised": null
+  },
+  "J3": {
+   "pairs": 248,
+   "mistral": 0.636,
+   "mistral_ci": [
+    0.595,
+    0.677
+   ],
+   "claude": 0.805,
+   "claude_ci": [
+    0.771,
+    0.839
+   ],
+   "difference": 0.169,
+   "difference_ci": [
+    0.124,
+    0.215
+   ],
+   "share_claude_not_better": 0.0,
+   "without_fate_stated": {
+    "pairs": 50,
+    "mistral": 0.596,
+    "mistral_ci": [
+     0.509,
+     0.681
+    ],
+    "claude": 0.744,
+    "claude_ci": [
+     0.658,
+     0.824
+    ],
+    "difference": 0.148,
+    "difference_ci": [
+     0.036,
+     0.261
+    ],
+    "share_claude_not_better": 0.005
+   },
+   "without_recognised": {
+    "pairs": 33,
+    "mistral": 0.58,
+    "mistral_ci": [
+     0.47,
+     0.689
+    ],
+    "claude": 0.749,
+    "claude_ci": [
+     0.629,
+     0.854
+    ],
+    "difference": 0.169,
+    "difference_ci": [
+     0.028,
+     0.302
+    ],
+    "share_claude_not_better": 0.009
+   }
+  },
+  "J3 soundness": {
+   "pairs": 248,
+   "mistral": 0.657,
+   "mistral_ci": [
+    0.617,
+    0.695
+   ],
+   "claude": 0.687,
+   "claude_ci": [
+    0.653,
+    0.719
+   ],
+   "difference": 0.03,
+   "difference_ci": [
+    -0.009,
+    0.068
+   ],
+   "share_claude_not_better": 0.065,
+   "without_fate_stated": {
+    "pairs": 50,
+    "mistral": 0.6,
+    "mistral_ci": [
+     0.508,
+     0.692
+    ],
+    "claude": 0.645,
+    "claude_ci": [
+     0.583,
+     0.71
+    ],
+    "difference": 0.045,
+    "difference_ci": [
+     -0.052,
+     0.137
+    ],
+    "share_claude_not_better": 0.182
+   },
+   "without_recognised": {
+    "pairs": 33,
+    "mistral": 0.6,
+    "mistral_ci": [
+     0.494,
+     0.708
+    ],
+    "claude": 0.669,
+    "claude_ci": [
+     0.588,
+     0.751
+    ],
+    "difference": 0.069,
+    "difference_ci": [
+     -0.039,
+     0.178
+    ],
+    "share_claude_not_better": 0.099
+   }
+  },
+  "J3 presentation": {
+   "pairs": 248,
+   "mistral": 0.621,
+   "mistral_ci": [
+    0.583,
+    0.657
+   ],
+   "claude": 0.647,
+   "claude_ci": [
+    0.611,
+    0.682
+   ],
+   "difference": 0.027,
+   "difference_ci": [
+    -0.014,
+    0.067
+   ],
+   "share_claude_not_better": 0.103,
+   "without_fate_stated": {
+    "pairs": 50,
+    "mistral": 0.593,
+    "mistral_ci": [
+     0.519,
+     0.664
+    ],
+    "claude": 0.627,
+    "claude_ci": [
+     0.556,
+     0.699
+    ],
+    "difference": 0.035,
+    "difference_ci": [
+     -0.054,
+     0.127
+    ],
+    "share_claude_not_better": 0.211
+   },
+   "without_recognised": {
+    "pairs": 33,
+    "mistral": 0.64,
+    "mistral_ci": [
+     0.552,
+     0.727
+    ],
+    "claude": 0.618,
+    "claude_ci": [
+     0.532,
+     0.702
+    ],
+    "difference": -0.022,
+    "difference_ci": [
+     -0.134,
+     0.09
+    ],
+    "share_claude_not_better": 0.642
+   }
+  },
+  "J1": {
+   "pairs": 250,
+   "mistral": 0.551,
+   "mistral_ci": [
+    0.511,
+    0.591
+   ],
+   "claude": 0.601,
+   "claude_ci": [
+    0.572,
+    0.63
+   ],
+   "difference": 0.05,
+   "difference_ci": [
+    0.006,
+    0.094
+   ],
+   "share_claude_not_better": 0.015,
+   "without_fate_stated": {
+    "pairs": 51,
+    "mistral": 0.531,
+    "mistral_ci": [
+     0.444,
+     0.614
+    ],
+    "claude": 0.602,
+    "claude_ci": [
+     0.547,
+     0.663
+    ],
+    "difference": 0.072,
+    "difference_ci": [
+     -0.018,
+     0.162
+    ],
+    "share_claude_not_better": 0.057
+   },
+   "without_recognised": {
+    "pairs": 33,
+    "mistral": 0.538,
+    "mistral_ci": [
+     0.432,
+     0.641
+    ],
+    "claude": 0.631,
+    "claude_ci": [
+     0.545,
+     0.719
+    ],
+    "difference": 0.093,
+    "difference_ci": [
+     -0.021,
+     0.21
+    ],
+    "share_claude_not_better": 0.056
+   }
+  },
+  "J2": {
+   "pairs": 40,
+   "mistral": 0.443,
+   "mistral_ci": [
+    0.335,
+    0.555
+   ],
+   "claude": 0.793,
+   "claude_ci": [
+    0.713,
+    0.873
+   ],
+   "difference": 0.35,
+   "difference_ci": [
+    0.225,
+    0.474
+   ],
+   "share_claude_not_better": 0.0,
+   "without_fate_stated": {
+    "pairs": 51,
+    "mistral": 0.578,
+    "mistral_ci": [
+     0.47,
+     0.682
+    ],
+    "claude": 0.721,
+    "claude_ci": [
+     0.639,
+     0.804
+    ],
+    "difference": 0.142,
+    "difference_ci": [
+     0.031,
+     0.26
+    ],
+    "share_claude_not_better": 0.007
+   },
+   "without_recognised": {
+    "pairs": 33,
+    "mistral": 0.593,
+    "mistral_ci": [
+     0.448,
+     0.731
+    ],
+    "claude": 0.702,
+    "claude_ci": [
+     0.583,
+     0.808
+    ],
+    "difference": 0.108,
+    "difference_ci": [
+     -0.037,
+     0.256
+    ],
+    "share_claude_not_better": 0.075
+   }
+  },
+  "Title and abstract only": {
+   "pairs": 249,
+   "mistral": 0.595,
+   "mistral_ci": [
+    0.556,
+    0.629
+   ],
+   "claude": 0.861,
+   "claude_ci": [
+    0.829,
+    0.891
+   ],
+   "difference": 0.266,
+   "difference_ci": [
+    0.222,
+    0.311
+   ],
+   "share_claude_not_better": 0.0,
+   "without_fate_stated": {
+    "pairs": 51,
+    "mistral": 0.511,
+    "mistral_ci": [
+     0.429,
+     0.594
+    ],
+    "claude": 0.639,
+    "claude_ci": [
+     0.543,
+     0.734
+    ],
+    "difference": 0.128,
+    "difference_ci": [
+     -0.008,
+     0.258
+    ],
+    "share_claude_not_better": 0.031
+   },
+   "without_recognised": {
+    "pairs": 33,
+    "mistral": 0.497,
+    "mistral_ci": [
+     0.39,
+     0.605
+    ],
+    "claude": 0.598,
+    "claude_ci": [
+     0.48,
+     0.712
+    ],
+    "difference": 0.101,
+    "difference_ci": [
+     -0.071,
+     0.279
+    ],
+    "share_claude_not_better": 0.133
+   }
+  }
+ },
+ "s1_verdicts": {
+  "Mistral Large 3": {
+   "papers": 100,
+   "claims": 497,
+   "verdicts": {
+    "Overstated": 126,
+    "Further testing required": 87,
+    "No counterevidence found in evidence examined": 227,
+    "Incomplete": 40,
+    "Not empirically testable": 11,
+    "Requires clarification": 6
+   },
+   "by_group": {
+    "rejected": {
+     "Overstated": 69,
+     "Further testing required": 45,
+     "Incomplete": 25,
+     "Not empirically testable": 3,
+     "No counterevidence found in evidence examined": 105,
+     "Requires clarification": 1
+    },
+    "accepted": {
+     "Overstated": 57,
+     "No counterevidence found in evidence examined": 122,
+     "Further testing required": 42,
+     "Incomplete": 15,
+     "Not empirically testable": 8,
+     "Requires clarification": 5
+    }
+   },
+   "papers_with_a_negative_verdict": {
+    "rejected": 38,
+    "accepted": 32
+   }
+  },
+  "Claude Opus 5.5": {
+   "papers": 100,
+   "claims": 493,
+   "verdicts": {
+    "Further testing required": 279,
+    "No counterevidence found in evidence examined": 59,
+    "Not empirically testable": 11,
+    "Incomplete": 24,
+    "Requires clarification": 56,
+    "Overstated": 64
+   },
+   "by_group": {
+    "rejected": {
+     "Further testing required": 137,
+     "No counterevidence found in evidence examined": 33,
+     "Requires clarification": 31,
+     "Overstated": 34,
+     "Incomplete": 12,
+     "Not empirically testable": 3
+    },
+    "accepted": {
+     "Not empirically testable": 8,
+     "Incomplete": 12,
+     "Requires clarification": 25,
+     "Further testing required": 142,
+     "No counterevidence found in evidence examined": 26,
+     "Overstated": 30
+    }
+   },
+   "papers_with_a_negative_verdict": {
+    "rejected": 26,
+    "accepted": 24
+   }
+  }
+ },
+ "j2": {
+  "Mistral Large 4": {
+   "rejected": {
+    "papers": 40,
+    "fatal": 29,
+    "recommendations": {
+     "reject": 14,
+     "minor revision": 1,
+     "major revision": 24,
+     "accept": 1
+    }
+   },
+   "accepted": {
+    "papers": 40,
+    "fatal": 31,
+    "recommendations": {
+     "major revision": 24,
+     "reject": 16
+    }
+   },
+   "without_fate_stated": {
+    "rejected": {
+     "papers": 51,
+     "fatal": 41,
+     "recommendations": {
+      "reject": 28,
+      "minor revision": 1,
+      "major revision": 22
+     }
+    },
+    "accepted": {
+     "papers": 51,
+     "fatal": 42,
+     "recommendations": {
+      "major revision": 31,
+      "reject": 20
+     }
+    }
+   }
+  },
+  "Claude Opus 5.5": {
+   "rejected": {
+    "papers": 40,
+    "fatal": 10,
+    "recommendations": {
+     "reject": 13,
+     "major revision": 27
+    }
+   },
+   "accepted": {
+    "papers": 40,
+    "fatal": 5,
+    "recommendations": {
+     "major revision": 37,
+     "reject": 3
+    }
+   },
+   "without_fate_stated": {
+    "rejected": {
+     "papers": 51,
+     "fatal": 21,
+     "recommendations": {
+      "reject": 26,
+      "major revision": 25
+     }
+    },
+    "accepted": {
+     "papers": 51,
+     "fatal": 9,
+     "recommendations": {
+      "major revision": 39,
+      "reject": 12
+     }
+    }
+   }
+  }
+ },
+ "j3_recommendations": {
+  "Mistral Large 3": {
+   "rejected": {
+    "major revision": 214,
+    "minor revision": 33,
+    "reject": 1
+   },
+   "accepted": {
+    "major revision": 192,
+    "minor revision": 56
+   }
+  },
+  "Claude Opus 5.5": {
+   "rejected": {
+    "reject": 125,
+    "major revision": 118,
+    "minor revision": 5
+   },
+   "accepted": {
+    "major revision": 196,
+    "reject": 31,
+    "minor revision": 21
+   }
+  }
+ }
+}

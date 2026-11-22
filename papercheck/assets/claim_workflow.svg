@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="900" viewBox="0 0 920 900" role="img" aria-label="PaperChecker workflow: the paper is read and its main claims identified; each claim is then located, its cited references found and checked, the literature searched, and the claim compared with earlier work and tested for falsification; claim findings and three paper-level checks form the report.">
+        <style>
+.read rect { fill: #e3ecf8; stroke: #3d6fb4; }
+  .claim rect { fill: #e4f2e8; stroke: #2f8251; }
+  .paper rect { fill: #f1f1ee; stroke: #8a8d86; stroke-dasharray: 5 4; }
+  .out rect { fill: #efe7f6; stroke: #7650a3; }
+  .box rect { stroke-width: 1.6; }
+  .loop { fill: rgba(47, 130, 81, 0.05); stroke: #2f8251; stroke-width: 1.4; stroke-dasharray: 7 5; }
+  .t { fill: #1d2421; font: 600 13.5px "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .s { fill: #59625d; font: 400 11.8px "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .tag { fill: #2f8251; font: 700 12px "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif; letter-spacing: 0.05em; }
+  .tag-grey { fill: #59625d; font: 700 12px "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif; letter-spacing: 0.05em; }
+  .edge { stroke: #8c958f; stroke-width: 1.5; fill: none; }
+  .edge-dash { stroke: #8c958f; stroke-width: 1.4; fill: none; stroke-dasharray: 4 4; }
+  .elabel { fill: #59625d; font: italic 400 11.5px "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .num { fill: #2f8251; font: 700 12px "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .arrowhead { fill: #8c958f; }
+</style>
+<rect width="920" height="900" fill="#ffffff"/>
+<defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="arrowhead"/>
+          </marker>
+        </defs>
+
+        <!-- Reading the paper (blue) -->
+        <g class="box read"><rect x="40" y="20" width="250" height="66" rx="8"/></g>
+        <text class="t" x="165" y="47" text-anchor="middle">Upload the PDF</text>
+        <text class="s" x="165" y="67" text-anchor="middle">publication to review</text>
+
+        <g class="box read"><rect x="335" y="20" width="250" height="66" rx="8"/></g>
+        <text class="t" x="460" y="47" text-anchor="middle">Read the paper</text>
+        <text class="s" x="460" y="67" text-anchor="middle">text, figures, bibliography, DOI, date</text>
+
+        <g class="box read"><rect x="630" y="20" width="250" height="66" rx="8"/></g>
+        <text class="t" x="755" y="47" text-anchor="middle">Identify the claims</text>
+        <text class="s" x="755" y="67" text-anchor="middle">keep the 5 main contributions</text>
+
+        <line class="edge" x1="290" y1="53" x2="333" y2="53" marker-end="url(#arr)"/>
+        <line class="edge" x1="585" y1="53" x2="628" y2="53" marker-end="url(#arr)"/>
+        <path class="edge" d="M755,86 V112 H460 V156" marker-end="url(#arr)"/>
+
+        <!-- Per-claim loop (green) -->
+        <rect class="loop" x="30" y="128" width="860" height="520" rx="14"/>
+        <text class="tag" x="52" y="152">FOR EACH OF THE 5 CLAIMS</text>
+
+        <g class="box claim"><rect x="300" y="158" width="320" height="62" rx="8"/></g>
+        <text class="num" x="316" y="183">1</text>
+        <text class="t" x="470" y="183" text-anchor="middle">Locate the claim in the paper</text>
+        <text class="s" x="470" y="203" text-anchor="middle">quotation, scope, assumptions, qualifications</text>
+
+        <line class="edge" x1="460" y1="220" x2="460" y2="248" marker-end="url(#arr)"/>
+
+        <g class="box claim"><rect x="300" y="250" width="320" height="62" rx="8"/></g>
+        <text class="num" x="316" y="275">2</text>
+        <text class="t" x="470" y="275" text-anchor="middle">Find the references it cites</text>
+        <text class="s" x="470" y="295" text-anchor="middle">citation markers in the claim's own sentence</text>
+
+        <!-- fork -->
+        <path class="edge" d="M380,312 V340 H205 V370" marker-end="url(#arr)"/>
+        <path class="edge" d="M540,312 V340 H690 V370" marker-end="url(#arr)"/>
+        <text class="elabel" x="615" y="333" text-anchor="middle">cited works added</text>
+
+        <g class="box claim"><rect x="60" y="372" width="290" height="76" rx="8"/></g>
+        <text class="num" x="76" y="397">3</text>
+        <text class="t" x="205" y="397" text-anchor="middle">Check each cited reference</text>
+        <text class="t" x="205" y="415" text-anchor="middle">supports the claim</text>
+        <text class="s" x="205" y="435" text-anchor="middle">judged against the reference's abstract</text>
+
+        <g class="box claim"><rect x="545" y="372" width="290" height="76" rx="8"/></g>
+        <text class="num" x="561" y="397">4</text>
+        <text class="t" x="690" y="397" text-anchor="middle">Search the literature</text>
+        <text class="s" x="690" y="417" text-anchor="middle">earlier work, before the originality cutoff;</text>
+        <text class="s" x="690" y="433" text-anchor="middle">later counterevidence, up to today</text>
+
+
+        <path class="edge" d="M620,448 V476 H590 V496" marker-end="url(#arr)"/>
+        <path class="edge" d="M760,448 V476 H785 V496" marker-end="url(#arr)"/>
+
+        <g class="box claim"><rect x="500" y="498" width="180" height="62" rx="8"/></g>
+        <text class="num" x="514" y="523">5</text>
+        <text class="t" x="590" y="523" text-anchor="middle">Is it new?</text>
+        <text class="s" x="590" y="543" text-anchor="middle">compare with earlier work</text>
+
+        <g class="box claim"><rect x="695" y="498" width="180" height="62" rx="8"/></g>
+        <text class="num" x="709" y="523">6</text>
+        <text class="t" x="785" y="523" text-anchor="middle">Try to falsify it</text>
+        <text class="s" x="785" y="543" text-anchor="middle">test on located evidence</text>
+
+        <!-- converge into claim finding -->
+        <path class="edge" d="M205,448 V600 H338" marker-end="url(#arr)"/>
+        <path class="edge" d="M590,560 V575 H500 V588" marker-end="url(#arr)"/>
+        <path class="edge" d="M785,560 V600 H582" marker-end="url(#arr)"/>
+
+        <g class="box claim"><rect x="340" y="590" width="240" height="46" rx="8"/></g>
+        <text class="t" x="460" y="611" text-anchor="middle">Claim finding</text>
+        <text class="s" x="460" y="628" text-anchor="middle">verdict with its quoted evidence</text>
+
+        <!-- Paper-level checks (grey) -->
+        <text class="tag-grey" x="52" y="690">PAPER-LEVEL CHECKS, OUTSIDE THE CLAIM LOOP</text>
+        <g class="box paper"><rect x="40" y="702" width="260" height="62" rx="8"/></g>
+        <text class="t" x="170" y="727" text-anchor="middle">Relevance of all references</text>
+        <text class="s" x="170" y="747" text-anchor="middle">each entry in its citation context</text>
+
+        <g class="box paper"><rect x="330" y="702" width="260" height="62" rx="8"/></g>
+        <text class="t" x="460" y="727" text-anchor="middle">Study design review</text>
+        <text class="s" x="460" y="747" text-anchor="middle">methods and inference, paper-wide</text>
+
+        <g class="box paper"><rect x="620" y="702" width="260" height="62" rx="8"/></g>
+        <text class="t" x="750" y="727" text-anchor="middle">Independent LLM opinion</text>
+        <text class="s" x="750" y="747" text-anchor="middle">optional; does not see the claims</text>
+
+        <!-- Report (violet) -->
+        <g class="box out"><rect x="130" y="812" width="660" height="70" rx="8"/></g>
+        <text class="t" x="460" y="838" text-anchor="middle">Report</text>
+        <text class="s" x="460" y="858" text-anchor="middle">0) Parsing · 1) Falsification of claims · 2) Relevance of the citations · 3) General LLM assessment</text>
+
+        <path class="edge" d="M460,636 V672" />
+        <path class="edge" d="M460,672 H900 V846 H792" marker-end="url(#arr)"/>
+        <text class="elabel" x="895" y="665" text-anchor="end">5 claim findings</text>
+        <line class="edge" x1="170" y1="764" x2="170" y2="810" marker-end="url(#arr)"/>
+        <line class="edge" x1="460" y1="764" x2="460" y2="810" marker-end="url(#arr)"/>
+        <line class="edge" x1="750" y1="764" x2="750" y2="810" marker-end="url(#arr)"/>
+      </svg>

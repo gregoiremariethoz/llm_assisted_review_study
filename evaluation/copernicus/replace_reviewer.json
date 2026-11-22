@@ -1,0 +1,1242 @@
+{
+ "opus_100_pairs": {
+  "papers": 200,
+  "reports": 436,
+  "papers_with_one_report": 16,
+  "all_pairs": {
+   "pairs": 100,
+   "auroc": {
+    "referees": {
+     "auroc": 0.856,
+     "ci": [
+      0.798,
+      0.905
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.865,
+     "ci": [
+      0.809,
+      0.912
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.805,
+     "ci": [
+      0.739,
+      0.867
+     ]
+    },
+    "harshest referee replaced by LLM": {
+     "auroc": 0.802,
+     "ci": [
+      0.74,
+      0.862
+     ]
+    },
+    "most lenient referee replaced by LLM": {
+     "auroc": 0.835,
+     "ci": [
+      0.777,
+      0.884
+     ]
+    },
+    "one referee alone": {
+     "auroc": 0.768,
+     "ci": [
+      0.693,
+      0.836
+     ]
+    },
+    "LLM alone": {
+     "auroc": 0.67,
+     "ci": [
+      0.615,
+      0.725
+     ]
+    }
+   },
+   "differences": {
+    "referees + LLM minus referees": {
+     "difference": 0.009,
+     "ci": [
+      -0.017,
+      0.036
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.051,
+     "ci": [
+      -0.105,
+      0.005
+     ]
+    },
+    "harshest referee replaced by LLM minus referees": {
+     "difference": -0.054,
+     "ci": [
+      -0.101,
+      -0.003
+     ]
+    },
+    "most lenient referee replaced by LLM minus referees": {
+     "difference": -0.021,
+     "ci": [
+      -0.071,
+      0.024
+     ]
+    },
+    "one referee alone minus referees": {
+     "difference": -0.088,
+     "ci": [
+      -0.153,
+      -0.033
+     ]
+    },
+    "LLM alone minus referees": {
+     "difference": -0.186,
+     "ci": [
+      -0.253,
+      -0.116
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.55,
+      "flagged_accepted": 0.07,
+      "balanced_accuracy": 0.74
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.81,
+      "flagged_accepted": 0.34,
+      "balanced_accuracy": 0.735
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.738,
+      "flagged_accepted": 0.323,
+      "balanced_accuracy": 0.707
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.65,
+      "flagged_accepted": 0.3,
+      "balanced_accuracy": 0.675
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.81,
+      "flagged_accepted": 0.34,
+      "balanced_accuracy": 0.735
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.44,
+      "flagged_accepted": 0.04,
+      "balanced_accuracy": 0.7
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.69,
+      "flagged_accepted": 0.13,
+      "balanced_accuracy": 0.78
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.666,
+      "flagged_accepted": 0.187,
+      "balanced_accuracy": 0.739
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.55,
+      "flagged_accepted": 0.11,
+      "balanced_accuracy": 0.72
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.79,
+      "flagged_accepted": 0.27,
+      "balanced_accuracy": 0.76
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.13,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.565
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.33,
+      "flagged_accepted": 0.02,
+      "balanced_accuracy": 0.655
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.31,
+      "flagged_accepted": 0.026,
+      "balanced_accuracy": 0.642
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.17,
+      "flagged_accepted": 0.01,
+      "balanced_accuracy": 0.58
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.44,
+      "flagged_accepted": 0.04,
+      "balanced_accuracy": 0.7
+     }
+    }
+   }
+  },
+  "pairs_with_two_or_more_reports_per_paper": {
+   "pairs": 84,
+   "auroc": {
+    "referees": {
+     "auroc": 0.857,
+     "ci": [
+      0.799,
+      0.909
+     ]
+    },
+    "one referee fewer": {
+     "auroc": 0.784,
+     "ci": [
+      0.705,
+      0.859
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.807,
+     "ci": [
+      0.739,
+      0.874
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.862,
+     "ci": [
+      0.803,
+      0.913
+     ]
+    }
+   },
+   "differences": {
+    "one referee fewer minus referees": {
+     "difference": -0.073,
+     "ci": [
+      -0.136,
+      -0.009
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.05,
+     "ci": [
+      -0.104,
+      0.008
+     ]
+    },
+    "referees + LLM minus referees": {
+     "difference": 0.004,
+     "ci": [
+      -0.021,
+      0.03
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.595,
+      "flagged_accepted": 0.083,
+      "balanced_accuracy": 0.756
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.376,
+      "flagged_accepted": 0.046,
+      "balanced_accuracy": 0.665
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.756,
+      "flagged_accepted": 0.336,
+      "balanced_accuracy": 0.71
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.833,
+      "flagged_accepted": 0.357,
+      "balanced_accuracy": 0.738
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.464,
+      "flagged_accepted": 0.048,
+      "balanced_accuracy": 0.708
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.348,
+      "flagged_accepted": 0.039,
+      "balanced_accuracy": 0.655
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.669,
+      "flagged_accepted": 0.189,
+      "balanced_accuracy": 0.74
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.702,
+      "flagged_accepted": 0.143,
+      "balanced_accuracy": 0.78
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.119,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.56
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.292,
+      "flagged_accepted": 0.03,
+      "balanced_accuracy": 0.631
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.278,
+      "flagged_accepted": 0.02,
+      "balanced_accuracy": 0.629
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.357,
+      "flagged_accepted": 0.024,
+      "balanced_accuracy": 0.667
+     }
+    }
+   }
+  }
+ },
+ "fable_on_its_pairs": {
+  "papers": 76,
+  "reports": 170,
+  "papers_with_one_report": 3,
+  "all_pairs": {
+   "pairs": 38,
+   "auroc": {
+    "referees": {
+     "auroc": 0.852,
+     "ci": [
+      0.768,
+      0.923
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.895,
+     "ci": [
+      0.815,
+      0.956
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.852,
+     "ci": [
+      0.754,
+      0.934
+     ]
+    },
+    "harshest referee replaced by LLM": {
+     "auroc": 0.841,
+     "ci": [
+      0.74,
+      0.925
+     ]
+    },
+    "most lenient referee replaced by LLM": {
+     "auroc": 0.882,
+     "ci": [
+      0.811,
+      0.94
+     ]
+    },
+    "one referee alone": {
+     "auroc": 0.769,
+     "ci": [
+      0.644,
+      0.871
+     ]
+    },
+    "LLM alone": {
+     "auroc": 0.737,
+     "ci": [
+      0.645,
+      0.829
+     ]
+    }
+   },
+   "differences": {
+    "referees + LLM minus referees": {
+     "difference": 0.043,
+     "ci": [
+      0.013,
+      0.08
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.0,
+     "ci": [
+      -0.081,
+      0.081
+     ]
+    },
+    "harshest referee replaced by LLM minus referees": {
+     "difference": -0.011,
+     "ci": [
+      -0.073,
+      0.047
+     ]
+    },
+    "most lenient referee replaced by LLM minus referees": {
+     "difference": 0.03,
+     "ci": [
+      -0.027,
+      0.085
+     ]
+    },
+    "one referee alone minus referees": {
+     "difference": -0.083,
+     "ci": [
+      -0.19,
+      0.006
+     ]
+    },
+    "LLM alone minus referees": {
+     "difference": -0.115,
+     "ci": [
+      -0.232,
+      -0.003
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.526,
+      "flagged_accepted": 0.079,
+      "balanced_accuracy": 0.724
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.763,
+      "flagged_accepted": 0.211,
+      "balanced_accuracy": 0.776
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.702,
+      "flagged_accepted": 0.181,
+      "balanced_accuracy": 0.761
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.632,
+      "flagged_accepted": 0.132,
+      "balanced_accuracy": 0.75
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.763,
+      "flagged_accepted": 0.211,
+      "balanced_accuracy": 0.776
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.447,
+      "flagged_accepted": 0.026,
+      "balanced_accuracy": 0.711
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.684,
+      "flagged_accepted": 0.053,
+      "balanced_accuracy": 0.816
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.635,
+      "flagged_accepted": 0.07,
+      "balanced_accuracy": 0.783
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.526,
+      "flagged_accepted": 0.026,
+      "balanced_accuracy": 0.75
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.737,
+      "flagged_accepted": 0.132,
+      "balanced_accuracy": 0.803
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.158,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.579
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.368,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.684
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.302,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.651
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.184,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.592
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.421,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.711
+     }
+    }
+   }
+  },
+  "pairs_with_two_or_more_reports_per_paper": {
+   "pairs": 35,
+   "auroc": {
+    "referees": {
+     "auroc": 0.855,
+     "ci": [
+      0.767,
+      0.926
+     ]
+    },
+    "one referee fewer": {
+     "auroc": 0.786,
+     "ci": [
+      0.664,
+      0.889
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.85,
+     "ci": [
+      0.742,
+      0.934
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.892,
+     "ci": [
+      0.805,
+      0.957
+     ]
+    }
+   },
+   "differences": {
+    "one referee fewer minus referees": {
+     "difference": -0.069,
+     "ci": [
+      -0.164,
+      0.018
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.005,
+     "ci": [
+      -0.082,
+      0.071
+     ]
+    },
+    "referees + LLM minus referees": {
+     "difference": 0.037,
+     "ci": [
+      0.009,
+      0.07
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.571,
+      "flagged_accepted": 0.086,
+      "balanced_accuracy": 0.743
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.376,
+      "flagged_accepted": 0.054,
+      "balanced_accuracy": 0.661
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.703,
+      "flagged_accepted": 0.196,
+      "balanced_accuracy": 0.753
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.771,
+      "flagged_accepted": 0.229,
+      "balanced_accuracy": 0.771
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.486,
+      "flagged_accepted": 0.029,
+      "balanced_accuracy": 0.729
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.359,
+      "flagged_accepted": 0.034,
+      "balanced_accuracy": 0.662
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.632,
+      "flagged_accepted": 0.078,
+      "balanced_accuracy": 0.777
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.686,
+      "flagged_accepted": 0.057,
+      "balanced_accuracy": 0.814
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.171,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.586
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.321,
+      "flagged_accepted": 0.015,
+      "balanced_accuracy": 0.653
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.273,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.637
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.4,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.7
+     }
+    }
+   }
+  }
+ },
+ "opus_on_fable_pairs": {
+  "papers": 76,
+  "reports": 170,
+  "papers_with_one_report": 3,
+  "all_pairs": {
+   "pairs": 38,
+   "auroc": {
+    "referees": {
+     "auroc": 0.852,
+     "ci": [
+      0.768,
+      0.923
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.885,
+     "ci": [
+      0.807,
+      0.953
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.83,
+     "ci": [
+      0.733,
+      0.921
+     ]
+    },
+    "harshest referee replaced by LLM": {
+     "auroc": 0.814,
+     "ci": [
+      0.712,
+      0.907
+     ]
+    },
+    "most lenient referee replaced by LLM": {
+     "auroc": 0.864,
+     "ci": [
+      0.776,
+      0.936
+     ]
+    },
+    "one referee alone": {
+     "auroc": 0.769,
+     "ci": [
+      0.644,
+      0.871
+     ]
+    },
+    "LLM alone": {
+     "auroc": 0.737,
+     "ci": [
+      0.645,
+      0.829
+     ]
+    }
+   },
+   "differences": {
+    "referees + LLM minus referees": {
+     "difference": 0.033,
+     "ci": [
+      0.002,
+      0.068
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.022,
+     "ci": [
+      -0.101,
+      0.055
+     ]
+    },
+    "harshest referee replaced by LLM minus referees": {
+     "difference": -0.038,
+     "ci": [
+      -0.105,
+      0.024
+     ]
+    },
+    "most lenient referee replaced by LLM minus referees": {
+     "difference": 0.011,
+     "ci": [
+      -0.058,
+      0.075
+     ]
+    },
+    "one referee alone minus referees": {
+     "difference": -0.083,
+     "ci": [
+      -0.19,
+      0.006
+     ]
+    },
+    "LLM alone minus referees": {
+     "difference": -0.115,
+     "ci": [
+      -0.215,
+      -0.01
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.526,
+      "flagged_accepted": 0.079,
+      "balanced_accuracy": 0.724
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.895,
+      "flagged_accepted": 0.421,
+      "balanced_accuracy": 0.737
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.881,
+      "flagged_accepted": 0.413,
+      "balanced_accuracy": 0.734
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.868,
+      "flagged_accepted": 0.395,
+      "balanced_accuracy": 0.737
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.895,
+      "flagged_accepted": 0.421,
+      "balanced_accuracy": 0.737
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.447,
+      "flagged_accepted": 0.026,
+      "balanced_accuracy": 0.711
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.816,
+      "flagged_accepted": 0.184,
+      "balanced_accuracy": 0.816
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.787,
+      "flagged_accepted": 0.236,
+      "balanced_accuracy": 0.776
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.711,
+      "flagged_accepted": 0.184,
+      "balanced_accuracy": 0.763
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.868,
+      "flagged_accepted": 0.289,
+      "balanced_accuracy": 0.789
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.158,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.579
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.447,
+      "flagged_accepted": 0.026,
+      "balanced_accuracy": 0.711
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.386,
+      "flagged_accepted": 0.057,
+      "balanced_accuracy": 0.664
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.211,
+      "flagged_accepted": 0.026,
+      "balanced_accuracy": 0.592
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.553,
+      "flagged_accepted": 0.079,
+      "balanced_accuracy": 0.737
+     }
+    }
+   }
+  },
+  "pairs_with_two_or_more_reports_per_paper": {
+   "pairs": 35,
+   "auroc": {
+    "referees": {
+     "auroc": 0.855,
+     "ci": [
+      0.767,
+      0.926
+     ]
+    },
+    "one referee fewer": {
+     "auroc": 0.786,
+     "ci": [
+      0.664,
+      0.889
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.846,
+     "ci": [
+      0.731,
+      0.931
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.886,
+     "ci": [
+      0.799,
+      0.952
+     ]
+    }
+   },
+   "differences": {
+    "one referee fewer minus referees": {
+     "difference": -0.069,
+     "ci": [
+      -0.164,
+      0.018
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.009,
+     "ci": [
+      -0.085,
+      0.063
+     ]
+    },
+    "referees + LLM minus referees": {
+     "difference": 0.031,
+     "ci": [
+      -0.002,
+      0.067
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.571,
+      "flagged_accepted": 0.086,
+      "balanced_accuracy": 0.743
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.376,
+      "flagged_accepted": 0.054,
+      "balanced_accuracy": 0.661
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.872,
+      "flagged_accepted": 0.39,
+      "balanced_accuracy": 0.741
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.886,
+      "flagged_accepted": 0.4,
+      "balanced_accuracy": 0.743
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.486,
+      "flagged_accepted": 0.029,
+      "balanced_accuracy": 0.729
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.359,
+      "flagged_accepted": 0.034,
+      "balanced_accuracy": 0.662
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.773,
+      "flagged_accepted": 0.2,
+      "balanced_accuracy": 0.786
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.8,
+      "flagged_accepted": 0.171,
+      "balanced_accuracy": 0.814
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.171,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.586
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.321,
+      "flagged_accepted": 0.015,
+      "balanced_accuracy": 0.653
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.362,
+      "flagged_accepted": 0.035,
+      "balanced_accuracy": 0.663
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.486,
+      "flagged_accepted": 0.029,
+      "balanced_accuracy": 0.729
+     }
+    }
+   }
+  }
+ },
+ "mistral_100_pairs": {
+  "papers": 200,
+  "reports": 436,
+  "papers_with_one_report": 16,
+  "all_pairs": {
+   "pairs": 100,
+   "auroc": {
+    "referees": {
+     "auroc": 0.856,
+     "ci": [
+      0.798,
+      0.905
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.852,
+     "ci": [
+      0.795,
+      0.902
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.765,
+     "ci": [
+      0.692,
+      0.834
+     ]
+    },
+    "harshest referee replaced by LLM": {
+     "auroc": 0.761,
+     "ci": [
+      0.698,
+      0.822
+     ]
+    },
+    "most lenient referee replaced by LLM": {
+     "auroc": 0.802,
+     "ci": [
+      0.744,
+      0.855
+     ]
+    },
+    "one referee alone": {
+     "auroc": 0.768,
+     "ci": [
+      0.693,
+      0.836
+     ]
+    },
+    "LLM alone": {
+     "auroc": 0.53,
+     "ci": [
+      0.49,
+      0.57
+     ]
+    }
+   },
+   "differences": {
+    "referees + LLM minus referees": {
+     "difference": -0.004,
+     "ci": [
+      -0.023,
+      0.014
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.091,
+     "ci": [
+      -0.151,
+      -0.031
+     ]
+    },
+    "harshest referee replaced by LLM minus referees": {
+     "difference": -0.095,
+     "ci": [
+      -0.14,
+      -0.046
+     ]
+    },
+    "most lenient referee replaced by LLM minus referees": {
+     "difference": -0.054,
+     "ci": [
+      -0.101,
+      -0.013
+     ]
+    },
+    "one referee alone minus referees": {
+     "difference": -0.088,
+     "ci": [
+      -0.153,
+      -0.033
+     ]
+    },
+    "LLM alone minus referees": {
+     "difference": -0.326,
+     "ci": [
+      -0.39,
+      -0.258
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.55,
+      "flagged_accepted": 0.07,
+      "balanced_accuracy": 0.74
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.55,
+      "flagged_accepted": 0.07,
+      "balanced_accuracy": 0.74
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.344,
+      "flagged_accepted": 0.039,
+      "balanced_accuracy": 0.653
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.12,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.56
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.54,
+      "flagged_accepted": 0.07,
+      "balanced_accuracy": 0.735
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.44,
+      "flagged_accepted": 0.04,
+      "balanced_accuracy": 0.7
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.4,
+      "flagged_accepted": 0.03,
+      "balanced_accuracy": 0.685
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.294,
+      "flagged_accepted": 0.024,
+      "balanced_accuracy": 0.635
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.11,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.555
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.48,
+      "flagged_accepted": 0.05,
+      "balanced_accuracy": 0.715
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.13,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.565
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.09,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.545
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.03,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.515
+     },
+     "harshest referee replaced by LLM": {
+      "flagged_rejected": 0.02,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.51
+     },
+     "most lenient referee replaced by LLM": {
+      "flagged_rejected": 0.05,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.525
+     }
+    }
+   }
+  },
+  "pairs_with_two_or_more_reports_per_paper": {
+   "pairs": 84,
+   "auroc": {
+    "referees": {
+     "auroc": 0.857,
+     "ci": [
+      0.799,
+      0.909
+     ]
+    },
+    "one referee fewer": {
+     "auroc": 0.784,
+     "ci": [
+      0.705,
+      0.859
+     ]
+    },
+    "one referee replaced by LLM": {
+     "auroc": 0.78,
+     "ci": [
+      0.7,
+      0.855
+     ]
+    },
+    "referees + LLM": {
+     "auroc": 0.853,
+     "ci": [
+      0.794,
+      0.906
+     ]
+    }
+   },
+   "differences": {
+    "one referee fewer minus referees": {
+     "difference": -0.073,
+     "ci": [
+      -0.136,
+      -0.009
+     ]
+    },
+    "one referee replaced by LLM minus referees": {
+     "difference": -0.077,
+     "ci": [
+      -0.14,
+      -0.011
+     ]
+    },
+    "referees + LLM minus referees": {
+     "difference": -0.004,
+     "ci": [
+      -0.026,
+      0.016
+     ]
+    }
+   },
+   "rules": {
+    "any opinion is reject": {
+     "referees": {
+      "flagged_rejected": 0.595,
+      "flagged_accepted": 0.083,
+      "balanced_accuracy": 0.756
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.376,
+      "flagged_accepted": 0.046,
+      "balanced_accuracy": 0.665
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.376,
+      "flagged_accepted": 0.046,
+      "balanced_accuracy": 0.665
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.595,
+      "flagged_accepted": 0.083,
+      "balanced_accuracy": 0.756
+     }
+    },
+    "mean of opinions below major revision": {
+     "referees": {
+      "flagged_rejected": 0.464,
+      "flagged_accepted": 0.048,
+      "balanced_accuracy": 0.708
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.348,
+      "flagged_accepted": 0.039,
+      "balanced_accuracy": 0.655
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.316,
+      "flagged_accepted": 0.029,
+      "balanced_accuracy": 0.644
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.417,
+      "flagged_accepted": 0.036,
+      "balanced_accuracy": 0.69
+     }
+    },
+    "majority of opinions is reject": {
+     "referees": {
+      "flagged_rejected": 0.119,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.56
+     },
+     "one referee fewer": {
+      "flagged_rejected": 0.292,
+      "flagged_accepted": 0.03,
+      "balanced_accuracy": 0.631
+     },
+     "one referee replaced by LLM": {
+      "flagged_rejected": 0.032,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.516
+     },
+     "referees + LLM": {
+      "flagged_rejected": 0.095,
+      "flagged_accepted": 0.0,
+      "balanced_accuracy": 0.548
+     }
+    }
+   }
+  }
+ }
+}

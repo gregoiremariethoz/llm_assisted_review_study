@@ -1,0 +1,2616 @@
+{
+ "pairs": 48,
+ "pairs_before_the_referee_condition": 50,
+ "auroc": {
+  "J3 Claude": {
+   "auroc": 0.743,
+   "ci": [
+    0.657,
+    0.828
+   ],
+   "scores": 96
+  },
+  "J3 Mistral": {
+   "auroc": 0.574,
+   "ci": [
+    0.489,
+    0.659
+   ],
+   "scores": 96
+  },
+  "J1 Claude": {
+   "auroc": 0.601,
+   "ci": [
+    0.542,
+    0.662
+   ],
+   "scores": 96
+  },
+  "J1 Mistral": {
+   "auroc": 0.516,
+   "ci": [
+    0.429,
+    0.596
+   ],
+   "scores": 96
+  },
+  "J2 Claude": {
+   "auroc": 0.704,
+   "ci": [
+    0.624,
+    0.788
+   ],
+   "scores": 96
+  },
+  "J2 Mistral": {
+   "auroc": 0.577,
+   "ci": [
+    0.464,
+    0.685
+   ],
+   "scores": 96
+  },
+  "B2 Claude": {
+   "auroc": 0.619,
+   "ci": [
+    0.52,
+    0.712
+   ],
+   "scores": 96
+  },
+  "B2 Mistral": {
+   "auroc": 0.501,
+   "ci": [
+    0.416,
+    0.587
+   ],
+   "scores": 96
+  },
+  "Text features": {
+   "auroc": 0.638,
+   "ci": [
+    0.534,
+    0.737
+   ],
+   "scores": 96
+  },
+  "Text features, trained on the development set": {
+   "auroc": 0.606,
+   "ci": [
+    0.493,
+    0.725
+   ],
+   "scores": 96
+  },
+  "Referees, one report": {
+   "auroc": 0.661,
+   "ci": [
+    0.59,
+    0.73
+   ],
+   "scores": 207
+  },
+  "Referees, mean of a paper's reports": {
+   "auroc": 0.766,
+   "ci": [
+    0.68,
+    0.846
+   ],
+   "scores": 96
+  },
+  "Referees, explicit recommendations": {
+   "auroc": 0.737,
+   "ci": [
+    0.572,
+    0.875
+   ],
+   "scores": 68
+  }
+ },
+ "differences": {
+  "J3 Claude minus Text features": {
+   "difference": 0.106,
+   "ci": [
+    0.002,
+    0.207
+   ],
+   "share_not_better": 0.022
+  },
+  "J3 Claude minus Text features, trained on the development set": {
+   "difference": 0.137,
+   "ci": [
+    0.037,
+    0.24
+   ],
+   "share_not_better": 0.003
+  },
+  "J3 Claude minus Referees, one report": {
+   "difference": 0.083,
+   "ci": [
+    -0.009,
+    0.173
+   ],
+   "share_not_better": 0.037
+  },
+  "J3 Claude minus Referees, mean of a paper's reports": {
+   "difference": -0.022,
+   "ci": [
+    -0.117,
+    0.08
+   ],
+   "share_not_better": 0.665
+  },
+  "J3 Mistral minus Text features": {
+   "difference": -0.064,
+   "ci": [
+    -0.204,
+    0.076
+   ],
+   "share_not_better": 0.808
+  },
+  "J3 Mistral minus Referees, one report": {
+   "difference": -0.087,
+   "ci": [
+    -0.191,
+    0.016
+   ],
+   "share_not_better": 0.947
+  },
+  "J3 Claude minus J3 Mistral": {
+   "difference": 0.17,
+   "ci": [
+    0.06,
+    0.279
+   ],
+   "share_not_better": 0.0
+  },
+  "J1 Claude minus J1 Mistral": {
+   "difference": 0.086,
+   "ci": [
+    -0.006,
+    0.181
+   ],
+   "share_not_better": 0.032
+  },
+  "J2 Claude minus J2 Mistral": {
+   "difference": 0.128,
+   "ci": [
+    0.019,
+    0.246
+   ],
+   "share_not_better": 0.011
+  },
+  "B2 Claude minus B2 Mistral": {
+   "difference": 0.118,
+   "ci": [
+    -0.028,
+    0.259
+   ],
+   "share_not_better": 0.057
+  },
+  "J3 Claude minus B2 Claude": {
+   "difference": 0.124,
+   "ci": [
+    0.029,
+    0.223
+   ],
+   "share_not_better": 0.004
+  },
+  "J3 Mistral minus B2 Mistral": {
+   "difference": 0.073,
+   "ci": [
+    -0.037,
+    0.187
+   ],
+   "share_not_better": 0.106
+  },
+  "J3 Claude minus J2 Claude": {
+   "difference": 0.039,
+   "ci": [
+    -0.011,
+    0.087
+   ],
+   "share_not_better": 0.068
+  },
+  "J2 Claude minus Referees, one report": {
+   "difference": 0.044,
+   "ci": [
+    -0.053,
+    0.138
+   ],
+   "share_not_better": 0.171
+  },
+  "J1 Claude minus Text features": {
+   "difference": -0.036,
+   "ci": [
+    -0.147,
+    0.082
+   ],
+   "share_not_better": 0.721
+  },
+  "J2 Claude minus Text features": {
+   "difference": 0.067,
+   "ci": [
+    -0.038,
+    0.18
+   ],
+   "share_not_better": 0.106
+  },
+  "B2 Claude minus Text features": {
+   "difference": -0.018,
+   "ci": [
+    -0.16,
+    0.128
+   ],
+   "share_not_better": 0.593
+  }
+ },
+ "agreement": {
+  "memory free pairs": {
+   "J3 Claude recommendation": {
+    "rho": 0.281,
+    "reports": 207,
+    "papers": 96,
+    "ci": [
+     0.143,
+     0.408
+    ]
+   },
+   "J3 Mistral recommendation": {
+    "rho": -0.108,
+    "reports": 207,
+    "papers": 96,
+    "ci": [
+     -0.214,
+     -0.004
+    ]
+   },
+   "J3 Claude": {
+    "rho": 0.296,
+    "reports": 207,
+    "papers": 96,
+    "ci": [
+     0.15,
+     0.418
+    ]
+   },
+   "J3 Mistral": {
+    "rho": 0.096,
+    "reports": 207,
+    "papers": 96,
+    "ci": [
+     -0.041,
+     0.238
+    ]
+   },
+   "two referees": {
+    "rho": 0.208,
+    "pairs_of_reports": 140,
+    "papers": 96
+   }
+  },
+  "all test set papers with the score": {
+   "J3 Claude recommendation": {
+    "rho": 0.269,
+    "reports": 1065,
+    "papers": 491
+   },
+   "J3 Mistral recommendation": {
+    "rho": 0.088,
+    "reports": 2175,
+    "papers": 990
+   },
+   "J3 Claude": {
+    "rho": 0.32,
+    "reports": 1065,
+    "papers": 491
+   },
+   "J3 Mistral": {
+    "rho": 0.145,
+    "reports": 2175,
+    "papers": 990
+   },
+   "two referees": {
+    "rho": 0.294,
+    "pairs_of_reports": 1506,
+    "papers": 990
+   }
+  }
+ },
+ "fatal_flaws": {
+  "J2 Mistral": {
+   "rejected": {
+    "papers": 48,
+    "fatal": 38
+   },
+   "accepted": {
+    "papers": 48,
+    "fatal": 40
+   }
+  },
+  "J2 Claude": {
+   "rejected": {
+    "papers": 48,
+    "fatal": 20
+   },
+   "accepted": {
+    "papers": 48,
+    "fatal": 9
+   }
+  }
+ },
+ "verdicts": {
+  "J3 Claude recommendation": {
+   "reject_share_rejected": 0.625,
+   "ci_rejected": [
+    0.479,
+    0.75
+   ],
+   "reject_share_accepted": 0.354,
+   "ci_accepted": [
+    0.229,
+    0.479
+   ],
+   "balanced_accuracy": 0.635,
+   "ci_balanced": [
+    0.542,
+    0.729
+   ],
+   "n_rejected": 48,
+   "n_accepted": 48
+  },
+  "J3 Mistral recommendation": {
+   "reject_share_rejected": 0.0,
+   "ci_rejected": [
+    0.0,
+    0.0
+   ],
+   "reject_share_accepted": 0.0,
+   "ci_accepted": [
+    0.0,
+    0.0
+   ],
+   "balanced_accuracy": 0.5,
+   "ci_balanced": [
+    0.5,
+    0.5
+   ],
+   "n_rejected": 48,
+   "n_accepted": 48
+  },
+  "Referees, one report": {
+   "reject_share_rejected": 0.181,
+   "ci_rejected": [
+    0.106,
+    0.265
+   ],
+   "reject_share_accepted": 0.01,
+   "ci_accepted": [
+    0.0,
+    0.03
+   ],
+   "balanced_accuracy": 0.586,
+   "ci_balanced": [
+    0.545,
+    0.629
+   ],
+   "n_rejected": 105,
+   "n_accepted": 102
+  },
+  "Referees, any report": {
+   "reject_share_rejected": 0.312,
+   "ci_rejected": [
+    0.188,
+    0.438
+   ],
+   "reject_share_accepted": 0.021,
+   "ci_accepted": [
+    0.0,
+    0.062
+   ],
+   "balanced_accuracy": 0.646,
+   "ci_balanced": [
+    0.573,
+    0.719
+   ],
+   "n_rejected": 48,
+   "n_accepted": 48
+  },
+  "differences": {
+   "J3 Claude recommendation minus Referees, one report": {
+    "difference": 0.049,
+    "ci": [
+     -0.05,
+     0.145
+    ]
+   },
+   "J3 Claude recommendation minus Referees, any report": {
+    "difference": -0.011,
+    "ci": [
+     -0.125,
+     0.104
+    ]
+   }
+  }
+ },
+ "reread_by_claude": {
+  "auroc": {
+   "J3 Claude": {
+    "auroc": 0.743,
+    "ci": [
+     0.655,
+     0.83
+    ],
+    "scores": 96
+   },
+   "J3 Mistral": {
+    "auroc": 0.574,
+    "ci": [
+     0.493,
+     0.655
+    ],
+    "scores": 96
+   },
+   "J1 Claude": {
+    "auroc": 0.601,
+    "ci": [
+     0.54,
+     0.663
+    ],
+    "scores": 96
+   },
+   "J1 Mistral": {
+    "auroc": 0.516,
+    "ci": [
+     0.429,
+     0.598
+    ],
+    "scores": 96
+   },
+   "J2 Claude": {
+    "auroc": 0.704,
+    "ci": [
+     0.619,
+     0.791
+    ],
+    "scores": 96
+   },
+   "J2 Mistral": {
+    "auroc": 0.577,
+    "ci": [
+     0.464,
+     0.68
+    ],
+    "scores": 96
+   },
+   "B2 Claude": {
+    "auroc": 0.619,
+    "ci": [
+     0.518,
+     0.718
+    ],
+    "scores": 96
+   },
+   "B2 Mistral": {
+    "auroc": 0.501,
+    "ci": [
+     0.42,
+     0.586
+    ],
+    "scores": 96
+   },
+   "Text features": {
+    "auroc": 0.638,
+    "ci": [
+     0.532,
+     0.739
+    ],
+    "scores": 96
+   },
+   "Text features, trained on the development set": {
+    "auroc": 0.606,
+    "ci": [
+     0.491,
+     0.713
+    ],
+    "scores": 96
+   },
+   "Referees, one report": {
+    "auroc": 0.735,
+    "ci": [
+     0.665,
+     0.803
+    ],
+    "scores": 207
+   },
+   "Referees, mean of a paper's reports": {
+    "auroc": 0.867,
+    "ci": [
+     0.798,
+     0.931
+    ],
+    "scores": 96
+   },
+   "Referees, explicit recommendations": {
+    "auroc": 0.764,
+    "ci": [
+     0.632,
+     0.889
+    ],
+    "scores": 80
+   }
+  },
+  "differences": {
+   "J3 Claude minus Text features": {
+    "difference": 0.106,
+    "ci": [
+     0.006,
+     0.213
+    ],
+    "share_not_better": 0.018
+   },
+   "J3 Claude minus Text features, trained on the development set": {
+    "difference": 0.137,
+    "ci": [
+     0.035,
+     0.242
+    ],
+    "share_not_better": 0.003
+   },
+   "J3 Claude minus Referees, one report": {
+    "difference": 0.008,
+    "ci": [
+     -0.086,
+     0.105
+    ],
+    "share_not_better": 0.422
+   },
+   "J3 Claude minus Referees, mean of a paper's reports": {
+    "difference": -0.124,
+    "ci": [
+     -0.216,
+     -0.021
+    ],
+    "share_not_better": 0.992
+   },
+   "J3 Mistral minus Text features": {
+    "difference": -0.064,
+    "ci": [
+     -0.206,
+     0.073
+    ],
+    "share_not_better": 0.821
+   },
+   "J3 Mistral minus Referees, one report": {
+    "difference": -0.161,
+    "ci": [
+     -0.255,
+     -0.068
+    ],
+    "share_not_better": 1.0
+   },
+   "J3 Claude minus J3 Mistral": {
+    "difference": 0.17,
+    "ci": [
+     0.061,
+     0.283
+    ],
+    "share_not_better": 0.0
+   },
+   "J1 Claude minus J1 Mistral": {
+    "difference": 0.086,
+    "ci": [
+     -0.012,
+     0.175
+    ],
+    "share_not_better": 0.043
+   },
+   "J2 Claude minus J2 Mistral": {
+    "difference": 0.128,
+    "ci": [
+     0.019,
+     0.246
+    ],
+    "share_not_better": 0.006
+   },
+   "B2 Claude minus B2 Mistral": {
+    "difference": 0.118,
+    "ci": [
+     -0.023,
+     0.261
+    ],
+    "share_not_better": 0.052
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": 0.124,
+    "ci": [
+     0.028,
+     0.225
+    ],
+    "share_not_better": 0.004
+   },
+   "J3 Mistral minus B2 Mistral": {
+    "difference": 0.073,
+    "ci": [
+     -0.03,
+     0.179
+    ],
+    "share_not_better": 0.091
+   },
+   "J3 Claude minus J2 Claude": {
+    "difference": 0.039,
+    "ci": [
+     -0.008,
+     0.087
+    ],
+    "share_not_better": 0.056
+   },
+   "J2 Claude minus Referees, one report": {
+    "difference": -0.031,
+    "ci": [
+     -0.129,
+     0.071
+    ],
+    "share_not_better": 0.709
+   },
+   "J1 Claude minus Text features": {
+    "difference": -0.036,
+    "ci": [
+     -0.154,
+     0.084
+    ],
+    "share_not_better": 0.721
+   },
+   "J2 Claude minus Text features": {
+    "difference": 0.067,
+    "ci": [
+     -0.036,
+     0.182
+    ],
+    "share_not_better": 0.112
+   },
+   "B2 Claude minus Text features": {
+    "difference": -0.018,
+    "ci": [
+     -0.167,
+     0.131
+    ],
+    "share_not_better": 0.596
+   }
+  },
+  "agreement": {
+   "memory free pairs": {
+    "J3 Claude recommendation": {
+     "rho": 0.296,
+     "reports": 207,
+     "papers": 96,
+     "ci": [
+      0.177,
+      0.411
+     ]
+    },
+    "J3 Mistral recommendation": {
+     "rho": -0.042,
+     "reports": 207,
+     "papers": 96,
+     "ci": [
+      -0.164,
+      0.058
+     ]
+    },
+    "J3 Claude": {
+     "rho": 0.308,
+     "reports": 207,
+     "papers": 96,
+     "ci": [
+      0.188,
+      0.423
+     ]
+    },
+    "J3 Mistral": {
+     "rho": 0.145,
+     "reports": 207,
+     "papers": 96,
+     "ci": [
+      0.013,
+      0.278
+     ]
+    },
+    "two referees": {
+     "rho": 0.183,
+     "pairs_of_reports": 140,
+     "papers": 96
+    }
+   },
+   "all test set papers with the score": {
+    "J3 Claude recommendation": {
+     "rho": 0.296,
+     "reports": 207,
+     "papers": 96
+    },
+    "J3 Mistral recommendation": {
+     "rho": 0.083,
+     "reports": 436,
+     "papers": 200
+    },
+    "J3 Claude": {
+     "rho": 0.308,
+     "reports": 207,
+     "papers": 96
+    },
+    "J3 Mistral": {
+     "rho": 0.198,
+     "reports": 436,
+     "papers": 200
+    },
+    "two referees": {
+     "rho": 0.275,
+     "pairs_of_reports": 301,
+     "papers": 200
+    }
+   }
+  },
+  "fatal_flaws": {
+   "J2 Mistral": {
+    "rejected": {
+     "papers": 48,
+     "fatal": 38
+    },
+    "accepted": {
+     "papers": 48,
+     "fatal": 40
+    }
+   },
+   "J2 Claude": {
+    "rejected": {
+     "papers": 48,
+     "fatal": 20
+    },
+    "accepted": {
+     "papers": 48,
+     "fatal": 9
+    }
+   }
+  },
+  "verdicts": {
+   "J3 Claude recommendation": {
+    "reject_share_rejected": 0.625,
+    "ci_rejected": [
+     0.479,
+     0.75
+    ],
+    "reject_share_accepted": 0.354,
+    "ci_accepted": [
+     0.229,
+     0.5
+    ],
+    "balanced_accuracy": 0.635,
+    "ci_balanced": [
+     0.542,
+     0.719
+    ],
+    "n_rejected": 48,
+    "n_accepted": 48
+   },
+   "J3 Mistral recommendation": {
+    "reject_share_rejected": 0.0,
+    "ci_rejected": [
+     0.0,
+     0.0
+    ],
+    "reject_share_accepted": 0.0,
+    "ci_accepted": [
+     0.0,
+     0.0
+    ],
+    "balanced_accuracy": 0.5,
+    "ci_balanced": [
+     0.5,
+     0.5
+    ],
+    "n_rejected": 48,
+    "n_accepted": 48
+   },
+   "Referees, one report": {
+    "reject_share_rejected": 0.276,
+    "ci_rejected": [
+     0.197,
+     0.365
+    ],
+    "reject_share_accepted": 0.02,
+    "ci_accepted": [
+     0.0,
+     0.05
+    ],
+    "balanced_accuracy": 0.628,
+    "ci_balanced": [
+     0.585,
+     0.677
+    ],
+    "n_rejected": 105,
+    "n_accepted": 102
+   },
+   "Referees, any report": {
+    "reject_share_rejected": 0.521,
+    "ci_rejected": [
+     0.375,
+     0.667
+    ],
+    "reject_share_accepted": 0.042,
+    "ci_accepted": [
+     0.0,
+     0.104
+    ],
+    "balanced_accuracy": 0.74,
+    "ci_balanced": [
+     0.667,
+     0.813
+    ],
+    "n_rejected": 48,
+    "n_accepted": 48
+   },
+   "differences": {
+    "J3 Claude recommendation minus Referees, one report": {
+     "difference": 0.007,
+     "ci": [
+      -0.094,
+      0.107
+     ]
+    },
+    "J3 Claude recommendation minus Referees, any report": {
+     "difference": -0.105,
+     "ci": [
+      -0.219,
+      0.021
+     ]
+    }
+   }
+  },
+  "readers": {
+   "reports": 436,
+   "same_recommendation": 353,
+   "within_one_step": 435,
+   "spearman": 0.791
+  }
+ },
+ "claude_code_pairs": {
+  "pairs": 52,
+  "auroc": {
+   "J3 Claude": {
+    "auroc": 0.801,
+    "ci": [
+     0.736,
+     0.866
+    ],
+    "scores": 104
+   },
+   "J3 Mistral": {
+    "auroc": 0.687,
+    "ci": [
+     0.617,
+     0.761
+    ],
+    "scores": 104
+   },
+   "J1 Claude": {
+    "auroc": 0.563,
+    "ci": [
+     0.498,
+     0.632
+    ],
+    "scores": 104
+   },
+   "J1 Mistral": {
+    "auroc": 0.556,
+    "ci": [
+     0.476,
+     0.639
+    ],
+    "scores": 104
+   },
+   "J2 Claude": {
+    "auroc": 0.793,
+    "ci": [
+     0.717,
+     0.865
+    ],
+    "scores": 104
+   },
+   "J2 Mistral": {
+    "auroc": 0.603,
+    "ci": [
+     0.503,
+     0.715
+    ],
+    "scores": 104
+   },
+   "B2 Claude": {
+    "auroc": 0.671,
+    "ci": [
+     0.594,
+     0.749
+    ],
+    "scores": 104
+   },
+   "B2 Mistral": {
+    "auroc": 0.612,
+    "ci": [
+     0.538,
+     0.687
+    ],
+    "scores": 104
+   },
+   "Text features": {
+    "auroc": 0.505,
+    "ci": [
+     0.393,
+     0.608
+    ],
+    "scores": 104
+   },
+   "Text features, trained on the development set": {
+    "auroc": 0.565,
+    "ci": [
+     0.462,
+     0.673
+    ],
+    "scores": 104
+   },
+   "Referees, one report": {
+    "auroc": 0.716,
+    "ci": [
+     0.658,
+     0.774
+    ],
+    "scores": 229
+   },
+   "Referees, mean of a paper's reports": {
+    "auroc": 0.803,
+    "ci": [
+     0.723,
+     0.876
+    ],
+    "scores": 104
+   },
+   "Referees, explicit recommendations": {
+    "auroc": 0.8,
+    "ci": [
+     0.694,
+     0.904
+    ],
+    "scores": 77
+   }
+  },
+  "differences": {
+   "J3 Claude minus Text features": {
+    "difference": 0.296,
+    "ci": [
+     0.193,
+     0.407
+    ],
+    "share_not_better": 0.0
+   },
+   "J3 Claude minus Text features, trained on the development set": {
+    "difference": 0.236,
+    "ci": [
+     0.139,
+     0.337
+    ],
+    "share_not_better": 0.0
+   },
+   "J3 Claude minus Referees, one report": {
+    "difference": 0.085,
+    "ci": [
+     0.004,
+     0.168
+    ],
+    "share_not_better": 0.018
+   },
+   "J3 Claude minus Referees, mean of a paper's reports": {
+    "difference": -0.002,
+    "ci": [
+     -0.094,
+     0.093
+    ],
+    "share_not_better": 0.525
+   },
+   "J3 Mistral minus Text features": {
+    "difference": 0.183,
+    "ci": [
+     0.038,
+     0.33
+    ],
+    "share_not_better": 0.005
+   },
+   "J3 Mistral minus Referees, one report": {
+    "difference": -0.029,
+    "ci": [
+     -0.12,
+     0.063
+    ],
+    "share_not_better": 0.728
+   },
+   "J3 Claude minus J3 Mistral": {
+    "difference": 0.114,
+    "ci": [
+     0.034,
+     0.192
+    ],
+    "share_not_better": 0.001
+   },
+   "J1 Claude minus J1 Mistral": {
+    "difference": 0.007,
+    "ci": [
+     -0.097,
+     0.107
+    ],
+    "share_not_better": 0.441
+   },
+   "J2 Claude minus J2 Mistral": {
+    "difference": 0.19,
+    "ci": [
+     0.084,
+     0.292
+    ],
+    "share_not_better": 0.0
+   },
+   "B2 Claude minus B2 Mistral": {
+    "difference": 0.059,
+    "ci": [
+     -0.036,
+     0.154
+    ],
+    "share_not_better": 0.113
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": 0.13,
+    "ci": [
+     0.067,
+     0.2
+    ],
+    "share_not_better": 0.0
+   },
+   "J3 Mistral minus B2 Mistral": {
+    "difference": 0.075,
+    "ci": [
+     -0.021,
+     0.18
+    ],
+    "share_not_better": 0.059
+   },
+   "J3 Claude minus J2 Claude": {
+    "difference": 0.008,
+    "ci": [
+     -0.03,
+     0.05
+    ],
+    "share_not_better": 0.327
+   },
+   "J2 Claude minus Referees, one report": {
+    "difference": 0.077,
+    "ci": [
+     -0.009,
+     0.165
+    ],
+    "share_not_better": 0.043
+   },
+   "J1 Claude minus Text features": {
+    "difference": 0.058,
+    "ci": [
+     -0.064,
+     0.188
+    ],
+    "share_not_better": 0.183
+   },
+   "J2 Claude minus Text features": {
+    "difference": 0.288,
+    "ci": [
+     0.179,
+     0.398
+    ],
+    "share_not_better": 0.0
+   },
+   "B2 Claude minus Text features": {
+    "difference": 0.167,
+    "ci": [
+     0.043,
+     0.289
+    ],
+    "share_not_better": 0.004
+   }
+  },
+  "agreement": {
+   "memory free pairs": {
+    "J3 Claude recommendation": {
+     "rho": 0.298,
+     "reports": 229,
+     "papers": 104,
+     "ci": [
+      0.165,
+      0.419
+     ]
+    },
+    "J3 Mistral recommendation": {
+     "rho": 0.138,
+     "reports": 229,
+     "papers": 104,
+     "ci": [
+      -0.005,
+      0.273
+     ]
+    },
+    "J3 Claude": {
+     "rho": 0.332,
+     "reports": 229,
+     "papers": 104,
+     "ci": [
+      0.183,
+      0.464
+     ]
+    },
+    "J3 Mistral": {
+     "rho": 0.22,
+     "reports": 229,
+     "papers": 104,
+     "ci": [
+      0.077,
+      0.352
+     ]
+    },
+    "two referees": {
+     "rho": 0.301,
+     "pairs_of_reports": 161,
+     "papers": 104
+    }
+   },
+   "all test set papers with the score": {
+    "J3 Claude recommendation": {
+     "rho": 0.273,
+     "reports": 1296,
+     "papers": 596
+    },
+    "J3 Mistral recommendation": {
+     "rho": 0.088,
+     "reports": 2175,
+     "papers": 990
+    },
+    "J3 Claude": {
+     "rho": 0.323,
+     "reports": 1296,
+     "papers": 596
+    },
+    "J3 Mistral": {
+     "rho": 0.145,
+     "reports": 2175,
+     "papers": 990
+    },
+    "two referees": {
+     "rho": 0.294,
+     "pairs_of_reports": 1506,
+     "papers": 990
+    }
+   }
+  },
+  "fatal_flaws": {
+   "J2 Mistral": {
+    "rejected": {
+     "papers": 52,
+     "fatal": 41
+    },
+    "accepted": {
+     "papers": 52,
+     "fatal": 36
+    }
+   },
+   "J2 Claude": {
+    "rejected": {
+     "papers": 52,
+     "fatal": 37
+    },
+    "accepted": {
+     "papers": 52,
+     "fatal": 20
+    }
+   }
+  },
+  "verdicts": {
+   "J3 Claude recommendation": {
+    "reject_share_rejected": 0.654,
+    "ci_rejected": [
+     0.519,
+     0.769
+    ],
+    "reject_share_accepted": 0.25,
+    "ci_accepted": [
+     0.135,
+     0.385
+    ],
+    "balanced_accuracy": 0.702,
+    "ci_balanced": [
+     0.635,
+     0.769
+    ],
+    "n_rejected": 52,
+    "n_accepted": 52
+   },
+   "J3 Mistral recommendation": {
+    "reject_share_rejected": 0.0,
+    "ci_rejected": [
+     0.0,
+     0.0
+    ],
+    "reject_share_accepted": 0.0,
+    "ci_accepted": [
+     0.0,
+     0.0
+    ],
+    "balanced_accuracy": 0.5,
+    "ci_balanced": [
+     0.5,
+     0.5
+    ],
+    "n_rejected": 52,
+    "n_accepted": 52
+   },
+   "Referees, one report": {
+    "reject_share_rejected": 0.236,
+    "ci_rejected": [
+     0.155,
+     0.33
+    ],
+    "reject_share_accepted": 0.042,
+    "ci_accepted": [
+     0.009,
+     0.08
+    ],
+    "balanced_accuracy": 0.597,
+    "ci_balanced": [
+     0.549,
+     0.649
+    ],
+    "n_rejected": 110,
+    "n_accepted": 119
+   },
+   "Referees, any report": {
+    "reject_share_rejected": 0.385,
+    "ci_rejected": [
+     0.25,
+     0.519
+    ],
+    "reject_share_accepted": 0.096,
+    "ci_accepted": [
+     0.019,
+     0.173
+    ],
+    "balanced_accuracy": 0.644,
+    "ci_balanced": [
+     0.567,
+     0.721
+    ],
+    "n_rejected": 52,
+    "n_accepted": 52
+   },
+   "differences": {
+    "J3 Claude recommendation minus Referees, one report": {
+     "difference": 0.105,
+     "ci": [
+      0.021,
+      0.191
+     ]
+    },
+    "J3 Claude recommendation minus Referees, any report": {
+     "difference": 0.058,
+     "ci": [
+      -0.048,
+      0.163
+     ]
+    }
+   }
+  },
+  "reread_by_claude": {
+   "auroc": {
+    "J3 Claude": {
+     "auroc": 0.801,
+     "ci": [
+      0.74,
+      0.867
+     ],
+     "scores": 104
+    },
+    "J3 Mistral": {
+     "auroc": 0.687,
+     "ci": [
+      0.614,
+      0.764
+     ],
+     "scores": 104
+    },
+    "J1 Claude": {
+     "auroc": 0.563,
+     "ci": [
+      0.496,
+      0.629
+     ],
+     "scores": 104
+    },
+    "J1 Mistral": {
+     "auroc": 0.556,
+     "ci": [
+      0.478,
+      0.634
+     ],
+     "scores": 104
+    },
+    "J2 Claude": {
+     "auroc": 0.793,
+     "ci": [
+      0.719,
+      0.862
+     ],
+     "scores": 104
+    },
+    "J2 Mistral": {
+     "auroc": 0.603,
+     "ci": [
+      0.497,
+      0.703
+     ],
+     "scores": 104
+    },
+    "B2 Claude": {
+     "auroc": 0.671,
+     "ci": [
+      0.594,
+      0.749
+     ],
+     "scores": 104
+    },
+    "B2 Mistral": {
+     "auroc": 0.612,
+     "ci": [
+      0.542,
+      0.682
+     ],
+     "scores": 104
+    },
+    "Text features": {
+     "auroc": 0.505,
+     "ci": [
+      0.4,
+      0.611
+     ],
+     "scores": 104
+    },
+    "Text features, trained on the development set": {
+     "auroc": 0.565,
+     "ci": [
+      0.464,
+      0.667
+     ],
+     "scores": 104
+    },
+    "Referees, one report": {
+     "auroc": 0.774,
+     "ci": [
+      0.708,
+      0.833
+     ],
+     "scores": 229
+    },
+    "Referees, mean of a paper's reports": {
+     "auroc": 0.849,
+     "ci": [
+      0.764,
+      0.92
+     ],
+     "scores": 104
+    },
+    "Referees, explicit recommendations": {
+     "auroc": 0.842,
+     "ci": [
+      0.754,
+      0.921
+     ],
+     "scores": 78
+    }
+   },
+   "differences": {
+    "J3 Claude minus Text features": {
+     "difference": 0.296,
+     "ci": [
+      0.194,
+      0.406
+     ],
+     "share_not_better": 0.0
+    },
+    "J3 Claude minus Text features, trained on the development set": {
+     "difference": 0.236,
+     "ci": [
+      0.136,
+      0.337
+     ],
+     "share_not_better": 0.0
+    },
+    "J3 Claude minus Referees, one report": {
+     "difference": 0.027,
+     "ci": [
+      -0.059,
+      0.116
+     ],
+     "share_not_better": 0.274
+    },
+    "J3 Claude minus Referees, mean of a paper's reports": {
+     "difference": -0.048,
+     "ci": [
+      -0.144,
+      0.057
+     ],
+     "share_not_better": 0.819
+    },
+    "J3 Mistral minus Text features": {
+     "difference": 0.183,
+     "ci": [
+      0.042,
+      0.335
+     ],
+     "share_not_better": 0.004
+    },
+    "J3 Mistral minus Referees, one report": {
+     "difference": -0.087,
+     "ci": [
+      -0.18,
+      0.016
+     ],
+     "share_not_better": 0.956
+    },
+    "J3 Claude minus J3 Mistral": {
+     "difference": 0.114,
+     "ci": [
+      0.042,
+      0.192
+     ],
+     "share_not_better": 0.003
+    },
+    "J1 Claude minus J1 Mistral": {
+     "difference": 0.007,
+     "ci": [
+      -0.09,
+      0.111
+     ],
+     "share_not_better": 0.437
+    },
+    "J2 Claude minus J2 Mistral": {
+     "difference": 0.19,
+     "ci": [
+      0.087,
+      0.298
+     ],
+     "share_not_better": 0.0
+    },
+    "B2 Claude minus B2 Mistral": {
+     "difference": 0.059,
+     "ci": [
+      -0.038,
+      0.15
+     ],
+     "share_not_better": 0.111
+    },
+    "J3 Claude minus B2 Claude": {
+     "difference": 0.13,
+     "ci": [
+      0.065,
+      0.204
+     ],
+     "share_not_better": 0.0
+    },
+    "J3 Mistral minus B2 Mistral": {
+     "difference": 0.075,
+     "ci": [
+      -0.028,
+      0.182
+     ],
+     "share_not_better": 0.069
+    },
+    "J3 Claude minus J2 Claude": {
+     "difference": 0.008,
+     "ci": [
+      -0.03,
+      0.052
+     ],
+     "share_not_better": 0.321
+    },
+    "J2 Claude minus Referees, one report": {
+     "difference": 0.019,
+     "ci": [
+      -0.066,
+      0.106
+     ],
+     "share_not_better": 0.347
+    },
+    "J1 Claude minus Text features": {
+     "difference": 0.058,
+     "ci": [
+      -0.06,
+      0.178
+     ],
+     "share_not_better": 0.167
+    },
+    "J2 Claude minus Text features": {
+     "difference": 0.288,
+     "ci": [
+      0.18,
+      0.401
+     ],
+     "share_not_better": 0.0
+    },
+    "B2 Claude minus Text features": {
+     "difference": 0.167,
+     "ci": [
+      0.035,
+      0.288
+     ],
+     "share_not_better": 0.004
+    }
+   },
+   "agreement": {
+    "memory free pairs": {
+     "J3 Claude recommendation": {
+      "rho": 0.273,
+      "reports": 229,
+      "papers": 104,
+      "ci": [
+       0.134,
+       0.418
+      ]
+     },
+     "J3 Mistral recommendation": {
+      "rho": 0.173,
+      "reports": 229,
+      "papers": 104,
+      "ci": [
+       0.048,
+       0.289
+      ]
+     },
+     "J3 Claude": {
+      "rho": 0.33,
+      "reports": 229,
+      "papers": 104,
+      "ci": [
+       0.177,
+       0.471
+      ]
+     },
+     "J3 Mistral": {
+      "rho": 0.236,
+      "reports": 229,
+      "papers": 104,
+      "ci": [
+       0.102,
+       0.364
+      ]
+     },
+     "two referees": {
+      "rho": 0.353,
+      "pairs_of_reports": 161,
+      "papers": 104
+     }
+    },
+    "all test set papers with the score": {
+     "J3 Claude recommendation": {
+      "rho": 0.282,
+      "reports": 436,
+      "papers": 200
+     },
+     "J3 Mistral recommendation": {
+      "rho": 0.083,
+      "reports": 436,
+      "papers": 200
+     },
+     "J3 Claude": {
+      "rho": 0.311,
+      "reports": 436,
+      "papers": 200
+     },
+     "J3 Mistral": {
+      "rho": 0.198,
+      "reports": 436,
+      "papers": 200
+     },
+     "two referees": {
+      "rho": 0.275,
+      "pairs_of_reports": 301,
+      "papers": 200
+     }
+    }
+   },
+   "fatal_flaws": {
+    "J2 Mistral": {
+     "rejected": {
+      "papers": 52,
+      "fatal": 41
+     },
+     "accepted": {
+      "papers": 52,
+      "fatal": 36
+     }
+    },
+    "J2 Claude": {
+     "rejected": {
+      "papers": 52,
+      "fatal": 37
+     },
+     "accepted": {
+      "papers": 52,
+      "fatal": 20
+     }
+    }
+   },
+   "verdicts": {
+    "J3 Claude recommendation": {
+     "reject_share_rejected": 0.654,
+     "ci_rejected": [
+      0.519,
+      0.788
+     ],
+     "reject_share_accepted": 0.25,
+     "ci_accepted": [
+      0.135,
+      0.365
+     ],
+     "balanced_accuracy": 0.702,
+     "ci_balanced": [
+      0.635,
+      0.769
+     ],
+     "n_rejected": 52,
+     "n_accepted": 52
+    },
+    "J3 Mistral recommendation": {
+     "reject_share_rejected": 0.0,
+     "ci_rejected": [
+      0.0,
+      0.0
+     ],
+     "reject_share_accepted": 0.0,
+     "ci_accepted": [
+      0.0,
+      0.0
+     ],
+     "balanced_accuracy": 0.5,
+     "ci_balanced": [
+      0.5,
+      0.5
+     ],
+     "n_rejected": 52,
+     "n_accepted": 52
+    },
+    "Referees, one report": {
+     "reject_share_rejected": 0.364,
+     "ci_rejected": [
+      0.27,
+      0.468
+     ],
+     "reject_share_accepted": 0.042,
+     "ci_accepted": [
+      0.009,
+      0.081
+     ],
+     "balanced_accuracy": 0.661,
+     "ci_balanced": [
+      0.61,
+      0.715
+     ],
+     "n_rejected": 110,
+     "n_accepted": 119
+    },
+    "Referees, any report": {
+     "reject_share_rejected": 0.577,
+     "ci_rejected": [
+      0.442,
+      0.712
+     ],
+     "reject_share_accepted": 0.096,
+     "ci_accepted": [
+      0.019,
+      0.173
+     ],
+     "balanced_accuracy": 0.74,
+     "ci_balanced": [
+      0.654,
+      0.817
+     ],
+     "n_rejected": 52,
+     "n_accepted": 52
+    },
+    "differences": {
+     "J3 Claude recommendation minus Referees, one report": {
+      "difference": 0.041,
+      "ci": [
+       -0.043,
+       0.122
+      ]
+     },
+     "J3 Claude recommendation minus Referees, any report": {
+      "difference": -0.038,
+      "ci": [
+       -0.144,
+       0.067
+      ]
+     }
+    }
+   }
+  }
+ },
+ "combined": {
+  "pairs": 100,
+  "api_pairs": 48,
+  "claude_code_pairs": 52,
+  "auroc": {
+   "J3 Claude": {
+    "auroc": 0.768,
+    "ci": [
+     0.712,
+     0.821
+    ],
+    "scores": 200
+   },
+   "J3 Mistral": {
+    "auroc": 0.636,
+    "ci": [
+     0.581,
+     0.693
+    ],
+    "scores": 200
+   },
+   "J1 Claude": {
+    "auroc": 0.581,
+    "ci": [
+     0.538,
+     0.628
+    ],
+    "scores": 200
+   },
+   "J1 Mistral": {
+    "auroc": 0.537,
+    "ci": [
+     0.479,
+     0.591
+    ],
+    "scores": 200
+   },
+   "J2 Claude": {
+    "auroc": 0.75,
+    "ci": [
+     0.693,
+     0.806
+    ],
+    "scores": 200
+   },
+   "J2 Mistral": {
+    "auroc": 0.593,
+    "ci": [
+     0.518,
+     0.668
+    ],
+    "scores": 200
+   },
+   "B2 Claude": {
+    "auroc": 0.646,
+    "ci": [
+     0.588,
+     0.703
+    ],
+    "scores": 200
+   },
+   "B2 Mistral": {
+    "auroc": 0.558,
+    "ci": [
+     0.502,
+     0.613
+    ],
+    "scores": 200
+   },
+   "Text features": {
+    "auroc": 0.567,
+    "ci": [
+     0.485,
+     0.639
+    ],
+    "scores": 200
+   },
+   "Text features, trained on the development set": {
+    "auroc": 0.587,
+    "ci": [
+     0.508,
+     0.662
+    ],
+    "scores": 200
+   },
+   "Referees, one report": {
+    "auroc": 0.69,
+    "ci": [
+     0.644,
+     0.737
+    ],
+    "scores": 436
+   },
+   "Referees, mean of a paper's reports": {
+    "auroc": 0.785,
+    "ci": [
+     0.727,
+     0.841
+    ],
+    "scores": 200
+   },
+   "Referees, explicit recommendations": {
+    "auroc": 0.766,
+    "ci": [
+     0.673,
+     0.858
+    ],
+    "scores": 145
+   }
+  },
+  "differences": {
+   "J3 Claude minus Text features": {
+    "difference": 0.201,
+    "ci": [
+     0.126,
+     0.278
+    ],
+    "share_not_better": 0.0
+   },
+   "J3 Claude minus Text features, trained on the development set": {
+    "difference": 0.181,
+    "ci": [
+     0.108,
+     0.26
+    ],
+    "share_not_better": 0.0
+   },
+   "J3 Claude minus Referees, one report": {
+    "difference": 0.078,
+    "ci": [
+     0.015,
+     0.141
+    ],
+    "share_not_better": 0.008
+   },
+   "J3 Claude minus Referees, mean of a paper's reports": {
+    "difference": -0.018,
+    "ci": [
+     -0.087,
+     0.052
+    ],
+    "share_not_better": 0.683
+   },
+   "J3 Mistral minus Text features": {
+    "difference": 0.069,
+    "ci": [
+     -0.031,
+     0.176
+    ],
+    "share_not_better": 0.092
+   },
+   "J3 Mistral minus Referees, one report": {
+    "difference": -0.054,
+    "ci": [
+     -0.121,
+     0.017
+    ],
+    "share_not_better": 0.933
+   },
+   "J3 Claude minus J3 Mistral": {
+    "difference": 0.131,
+    "ci": [
+     0.064,
+     0.2
+    ],
+    "share_not_better": 0.0
+   },
+   "J1 Claude minus J1 Mistral": {
+    "difference": 0.045,
+    "ci": [
+     -0.025,
+     0.111
+    ],
+    "share_not_better": 0.108
+   },
+   "J2 Claude minus J2 Mistral": {
+    "difference": 0.157,
+    "ci": [
+     0.081,
+     0.239
+    ],
+    "share_not_better": 0.0
+   },
+   "B2 Claude minus B2 Mistral": {
+    "difference": 0.088,
+    "ci": [
+     0.006,
+     0.169
+    ],
+    "share_not_better": 0.017
+   },
+   "J3 Claude minus B2 Claude": {
+    "difference": 0.122,
+    "ci": [
+     0.064,
+     0.179
+    ],
+    "share_not_better": 0.0
+   },
+   "J3 Mistral minus B2 Mistral": {
+    "difference": 0.078,
+    "ci": [
+     0.006,
+     0.151
+    ],
+    "share_not_better": 0.018
+   },
+   "J3 Claude minus J2 Claude": {
+    "difference": 0.017,
+    "ci": [
+     -0.012,
+     0.048
+    ],
+    "share_not_better": 0.135
+   },
+   "J2 Claude minus Referees, one report": {
+    "difference": 0.06,
+    "ci": [
+     -0.003,
+     0.125
+    ],
+    "share_not_better": 0.03
+   },
+   "J1 Claude minus Text features": {
+    "difference": 0.014,
+    "ci": [
+     -0.072,
+     0.105
+    ],
+    "share_not_better": 0.384
+   },
+   "J2 Claude minus Text features": {
+    "difference": 0.183,
+    "ci": [
+     0.106,
+     0.261
+    ],
+    "share_not_better": 0.0
+   },
+   "B2 Claude minus Text features": {
+    "difference": 0.079,
+    "ci": [
+     -0.015,
+     0.177
+    ],
+    "share_not_better": 0.053
+   }
+  },
+  "agreement": {
+   "memory free pairs": {
+    "J3 Claude recommendation": {
+     "rho": 0.289,
+     "reports": 436,
+     "papers": 200,
+     "ci": [
+      0.193,
+      0.377
+     ]
+    },
+    "J3 Mistral recommendation": {
+     "rho": 0.04,
+     "reports": 436,
+     "papers": 200,
+     "ci": [
+      -0.059,
+      0.145
+     ]
+    },
+    "J3 Claude": {
+     "rho": 0.308,
+     "reports": 436,
+     "papers": 200,
+     "ci": [
+      0.209,
+      0.395
+     ]
+    },
+    "J3 Mistral": {
+     "rho": 0.169,
+     "reports": 436,
+     "papers": 200,
+     "ci": [
+      0.072,
+      0.267
+     ]
+    },
+    "two referees": {
+     "rho": 0.259,
+     "pairs_of_reports": 301,
+     "papers": 200
+    }
+   },
+   "all test set papers with the score": {
+    "J3 Claude recommendation": {
+     "rho": 0.273,
+     "reports": 1296,
+     "papers": 596
+    },
+    "J3 Mistral recommendation": {
+     "rho": 0.088,
+     "reports": 2175,
+     "papers": 990
+    },
+    "J3 Claude": {
+     "rho": 0.323,
+     "reports": 1296,
+     "papers": 596
+    },
+    "J3 Mistral": {
+     "rho": 0.145,
+     "reports": 2175,
+     "papers": 990
+    },
+    "two referees": {
+     "rho": 0.294,
+     "pairs_of_reports": 1506,
+     "papers": 990
+    }
+   }
+  },
+  "fatal_flaws": {
+   "J2 Mistral": {
+    "rejected": {
+     "papers": 100,
+     "fatal": 79
+    },
+    "accepted": {
+     "papers": 100,
+     "fatal": 76
+    }
+   },
+   "J2 Claude": {
+    "rejected": {
+     "papers": 100,
+     "fatal": 57
+    },
+    "accepted": {
+     "papers": 100,
+     "fatal": 29
+    }
+   }
+  },
+  "verdicts": {
+   "J3 Claude recommendation": {
+    "reject_share_rejected": 0.64,
+    "ci_rejected": [
+     0.55,
+     0.73
+    ],
+    "reject_share_accepted": 0.3,
+    "ci_accepted": [
+     0.22,
+     0.39
+    ],
+    "balanced_accuracy": 0.67,
+    "ci_balanced": [
+     0.615,
+     0.725
+    ],
+    "n_rejected": 100,
+    "n_accepted": 100
+   },
+   "J3 Mistral recommendation": {
+    "reject_share_rejected": 0.0,
+    "ci_rejected": [
+     0.0,
+     0.0
+    ],
+    "reject_share_accepted": 0.0,
+    "ci_accepted": [
+     0.0,
+     0.0
+    ],
+    "balanced_accuracy": 0.5,
+    "ci_balanced": [
+     0.5,
+     0.5
+    ],
+    "n_rejected": 100,
+    "n_accepted": 100
+   },
+   "Referees, one report": {
+    "reject_share_rejected": 0.209,
+    "ci_rejected": [
+     0.149,
+     0.271
+    ],
+    "reject_share_accepted": 0.027,
+    "ci_accepted": [
+     0.009,
+     0.05
+    ],
+    "balanced_accuracy": 0.591,
+    "ci_balanced": [
+     0.557,
+     0.625
+    ],
+    "n_rejected": 215,
+    "n_accepted": 221
+   },
+   "Referees, any report": {
+    "reject_share_rejected": 0.35,
+    "ci_rejected": [
+     0.26,
+     0.45
+    ],
+    "reject_share_accepted": 0.06,
+    "ci_accepted": [
+     0.02,
+     0.11
+    ],
+    "balanced_accuracy": 0.645,
+    "ci_balanced": [
+     0.595,
+     0.7
+    ],
+    "n_rejected": 100,
+    "n_accepted": 100
+   },
+   "differences": {
+    "J3 Claude recommendation minus Referees, one report": {
+     "difference": 0.079,
+     "ci": [
+      0.016,
+      0.144
+     ]
+    },
+    "J3 Claude recommendation minus Referees, any report": {
+     "difference": 0.025,
+     "ci": [
+      -0.055,
+      0.1
+     ]
+    }
+   }
+  },
+  "reread_by_claude": {
+   "auroc": {
+    "J3 Claude": {
+     "auroc": 0.768,
+     "ci": [
+      0.712,
+      0.819
+     ],
+     "scores": 200
+    },
+    "J3 Mistral": {
+     "auroc": 0.636,
+     "ci": [
+      0.579,
+      0.691
+     ],
+     "scores": 200
+    },
+    "J1 Claude": {
+     "auroc": 0.581,
+     "ci": [
+      0.539,
+      0.628
+     ],
+     "scores": 200
+    },
+    "J1 Mistral": {
+     "auroc": 0.537,
+     "ci": [
+      0.479,
+      0.595
+     ],
+     "scores": 200
+    },
+    "J2 Claude": {
+     "auroc": 0.75,
+     "ci": [
+      0.693,
+      0.804
+     ],
+     "scores": 200
+    },
+    "J2 Mistral": {
+     "auroc": 0.593,
+     "ci": [
+      0.52,
+      0.668
+     ],
+     "scores": 200
+    },
+    "B2 Claude": {
+     "auroc": 0.646,
+     "ci": [
+      0.586,
+      0.702
+     ],
+     "scores": 200
+    },
+    "B2 Mistral": {
+     "auroc": 0.558,
+     "ci": [
+      0.503,
+      0.613
+     ],
+     "scores": 200
+    },
+    "Text features": {
+     "auroc": 0.567,
+     "ci": [
+      0.495,
+      0.644
+     ],
+     "scores": 200
+    },
+    "Text features, trained on the development set": {
+     "auroc": 0.587,
+     "ci": [
+      0.51,
+      0.661
+     ],
+     "scores": 200
+    },
+    "Referees, one report": {
+     "auroc": 0.755,
+     "ci": [
+      0.707,
+      0.801
+     ],
+     "scores": 436
+    },
+    "Referees, mean of a paper's reports": {
+     "auroc": 0.856,
+     "ci": [
+      0.802,
+      0.904
+     ],
+     "scores": 200
+    },
+    "Referees, explicit recommendations": {
+     "auroc": 0.799,
+     "ci": [
+      0.716,
+      0.876
+     ],
+     "scores": 158
+    }
+   },
+   "differences": {
+    "J3 Claude minus Text features": {
+     "difference": 0.201,
+     "ci": [
+      0.123,
+      0.277
+     ],
+     "share_not_better": 0.0
+    },
+    "J3 Claude minus Text features, trained on the development set": {
+     "difference": 0.181,
+     "ci": [
+      0.105,
+      0.253
+     ],
+     "share_not_better": 0.0
+    },
+    "J3 Claude minus Referees, one report": {
+     "difference": 0.012,
+     "ci": [
+      -0.053,
+      0.079
+     ],
+     "share_not_better": 0.362
+    },
+    "J3 Claude minus Referees, mean of a paper's reports": {
+     "difference": -0.088,
+     "ci": [
+      -0.158,
+      -0.015
+     ],
+     "share_not_better": 0.993
+    },
+    "J3 Mistral minus Text features": {
+     "difference": 0.069,
+     "ci": [
+      -0.035,
+      0.172
+     ],
+     "share_not_better": 0.097
+    },
+    "J3 Mistral minus Referees, one report": {
+     "difference": -0.119,
+     "ci": [
+      -0.189,
+      -0.05
+     ],
+     "share_not_better": 1.0
+    },
+    "J3 Claude minus J3 Mistral": {
+     "difference": 0.131,
+     "ci": [
+      0.064,
+      0.198
+     ],
+     "share_not_better": 0.001
+    },
+    "J1 Claude minus J1 Mistral": {
+     "difference": 0.045,
+     "ci": [
+      -0.024,
+      0.114
+     ],
+     "share_not_better": 0.099
+    },
+    "J2 Claude minus J2 Mistral": {
+     "difference": 0.157,
+     "ci": [
+      0.081,
+      0.23
+     ],
+     "share_not_better": 0.0
+    },
+    "B2 Claude minus B2 Mistral": {
+     "difference": 0.088,
+     "ci": [
+      0.004,
+      0.17
+     ],
+     "share_not_better": 0.019
+    },
+    "J3 Claude minus B2 Claude": {
+     "difference": 0.122,
+     "ci": [
+      0.065,
+      0.178
+     ],
+     "share_not_better": 0.0
+    },
+    "J3 Mistral minus B2 Mistral": {
+     "difference": 0.078,
+     "ci": [
+      0.003,
+      0.158
+     ],
+     "share_not_better": 0.019
+    },
+    "J3 Claude minus J2 Claude": {
+     "difference": 0.017,
+     "ci": [
+      -0.014,
+      0.048
+     ],
+     "share_not_better": 0.136
+    },
+    "J2 Claude minus Referees, one report": {
+     "difference": -0.005,
+     "ci": [
+      -0.069,
+      0.061
+     ],
+     "share_not_better": 0.564
+    },
+    "J1 Claude minus Text features": {
+     "difference": 0.014,
+     "ci": [
+      -0.073,
+      0.103
+     ],
+     "share_not_better": 0.382
+    },
+    "J2 Claude minus Text features": {
+     "difference": 0.183,
+     "ci": [
+      0.106,
+      0.261
+     ],
+     "share_not_better": 0.0
+    },
+    "B2 Claude minus Text features": {
+     "difference": 0.079,
+     "ci": [
+      -0.019,
+      0.173
+     ],
+     "share_not_better": 0.054
+    }
+   },
+   "agreement": {
+    "memory free pairs": {
+     "J3 Claude recommendation": {
+      "rho": 0.282,
+      "reports": 436,
+      "papers": 200,
+      "ci": [
+       0.191,
+       0.37
+      ]
+     },
+     "J3 Mistral recommendation": {
+      "rho": 0.083,
+      "reports": 436,
+      "papers": 200,
+      "ci": [
+       -0.008,
+       0.172
+      ]
+     },
+     "J3 Claude": {
+      "rho": 0.311,
+      "reports": 436,
+      "papers": 200,
+      "ci": [
+       0.211,
+       0.406
+      ]
+     },
+     "J3 Mistral": {
+      "rho": 0.198,
+      "reports": 436,
+      "papers": 200,
+      "ci": [
+       0.106,
+       0.287
+      ]
+     },
+     "two referees": {
+      "rho": 0.275,
+      "pairs_of_reports": 301,
+      "papers": 200
+     }
+    },
+    "all test set papers with the score": {
+     "J3 Claude recommendation": {
+      "rho": 0.282,
+      "reports": 436,
+      "papers": 200
+     },
+     "J3 Mistral recommendation": {
+      "rho": 0.083,
+      "reports": 436,
+      "papers": 200
+     },
+     "J3 Claude": {
+      "rho": 0.311,
+      "reports": 436,
+      "papers": 200
+     },
+     "J3 Mistral": {
+      "rho": 0.198,
+      "reports": 436,
+      "papers": 200
+     },
+     "two referees": {
+      "rho": 0.275,
+      "pairs_of_reports": 301,
+      "papers": 200
+     }
+    }
+   },
+   "fatal_flaws": {
+    "J2 Mistral": {
+     "rejected": {
+      "papers": 100,
+      "fatal": 79
+     },
+     "accepted": {
+      "papers": 100,
+      "fatal": 76
+     }
+    },
+    "J2 Claude": {
+     "rejected": {
+      "papers": 100,
+      "fatal": 57
+     },
+     "accepted": {
+      "papers": 100,
+      "fatal": 29
+     }
+    }
+   },
+   "verdicts": {
+    "J3 Claude recommendation": {
+     "reject_share_rejected": 0.64,
+     "ci_rejected": [
+      0.55,
+      0.73
+     ],
+     "reject_share_accepted": 0.3,
+     "ci_accepted": [
+      0.22,
+      0.39
+     ],
+     "balanced_accuracy": 0.67,
+     "ci_balanced": [
+      0.62,
+      0.725
+     ],
+     "n_rejected": 100,
+     "n_accepted": 100
+    },
+    "J3 Mistral recommendation": {
+     "reject_share_rejected": 0.0,
+     "ci_rejected": [
+      0.0,
+      0.0
+     ],
+     "reject_share_accepted": 0.0,
+     "ci_accepted": [
+      0.0,
+      0.0
+     ],
+     "balanced_accuracy": 0.5,
+     "ci_balanced": [
+      0.5,
+      0.5
+     ],
+     "n_rejected": 100,
+     "n_accepted": 100
+    },
+    "Referees, one report": {
+     "reject_share_rejected": 0.321,
+     "ci_rejected": [
+      0.256,
+      0.386
+     ],
+     "reject_share_accepted": 0.032,
+     "ci_accepted": [
+      0.009,
+      0.056
+     ],
+     "balanced_accuracy": 0.645,
+     "ci_balanced": [
+      0.61,
+      0.679
+     ],
+     "n_rejected": 215,
+     "n_accepted": 221
+    },
+    "Referees, any report": {
+     "reject_share_rejected": 0.55,
+     "ci_rejected": [
+      0.45,
+      0.64
+     ],
+     "reject_share_accepted": 0.07,
+     "ci_accepted": [
+      0.03,
+      0.12
+     ],
+     "balanced_accuracy": 0.74,
+     "ci_balanced": [
+      0.685,
+      0.795
+     ],
+     "n_rejected": 100,
+     "n_accepted": 100
+    },
+    "differences": {
+     "J3 Claude recommendation minus Referees, one report": {
+      "difference": 0.025,
+      "ci": [
+       -0.036,
+       0.091
+      ]
+     },
+     "J3 Claude recommendation minus Referees, any report": {
+      "difference": -0.07,
+      "ci": [
+       -0.145,
+       0.01
+      ]
+     }
+    }
+   }
+  }
+ }
+}

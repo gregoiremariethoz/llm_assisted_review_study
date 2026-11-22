@@ -1,0 +1,128 @@
+{
+ "papers": 40,
+ "design": "10 memory-free pairs and 10 remembered pairs, each paper read as submitted and anonymised, Fable 5.1 subagents",
+ "clean": {
+  "pairs": 10,
+  "papers": 20,
+  "auroc": {
+   "original": {
+    "auroc": 0.745,
+    "ci": [
+     0.55,
+     0.925
+    ]
+   },
+   "anonymised": {
+    "auroc": 0.685,
+    "ci": [
+     0.455,
+     0.885
+    ]
+   }
+  },
+  "auroc_difference_anonymised_minus_original": {
+   "difference": -0.06,
+   "ci": [
+    -0.225,
+    0.095
+   ]
+  },
+  "pairs_ordered_right": {
+   "original": 7,
+   "anonymised": 6
+  },
+  "mean_acceptance_probability": {
+   "original": {
+    "rejected": 28.7,
+    "accepted": 48.9
+   },
+   "anonymised": {
+    "rejected": 31.0,
+    "accepted": 40.8
+   }
+  },
+  "shift_per_paper": {
+   "mean": -2.9,
+   "mean_absolute": 8.6,
+   "max_absolute": 22.0
+  },
+  "spearman_original_vs_anonymised": 0.907,
+  "recommendation_changed": 2,
+  "recommendations": {
+   "original": {
+    "reject": 7,
+    "major revision": 13,
+    "minor revision": 0,
+    "accept": 0
+   },
+   "anonymised": {
+    "reject": 7,
+    "major revision": 13,
+    "minor revision": 0,
+    "accept": 0
+   }
+  }
+ },
+ "remembered": {
+  "pairs": 10,
+  "papers": 20,
+  "auroc": {
+   "original": {
+    "auroc": 0.84,
+    "ci": [
+     0.655,
+     0.99
+    ]
+   },
+   "anonymised": {
+    "auroc": 0.865,
+    "ci": [
+     0.775,
+     0.975
+    ]
+   }
+  },
+  "auroc_difference_anonymised_minus_original": {
+   "difference": 0.025,
+   "ci": [
+    -0.1,
+    0.225
+   ]
+  },
+  "pairs_ordered_right": {
+   "original": 9,
+   "anonymised": 10
+  },
+  "mean_acceptance_probability": {
+   "original": {
+    "rejected": 51.5,
+    "accepted": 69.7
+   },
+   "anonymised": {
+    "rejected": 49.5,
+    "accepted": 66.6
+   }
+  },
+  "shift_per_paper": {
+   "mean": -2.5,
+   "mean_absolute": 4.8,
+   "max_absolute": 23.0
+  },
+  "spearman_original_vs_anonymised": 0.893,
+  "recommendation_changed": 2,
+  "recommendations": {
+   "original": {
+    "reject": 1,
+    "major revision": 16,
+    "minor revision": 3,
+    "accept": 0
+   },
+   "anonymised": {
+    "reject": 1,
+    "major revision": 18,
+    "minor revision": 1,
+    "accept": 0
+   }
+  }
+ }
+}
