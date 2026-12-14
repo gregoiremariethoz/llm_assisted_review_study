@@ -1,4 +1,4 @@
-# Automated fact checking vs peer review
+# Weighing strategies for LLM-based peer review
 
 Code and data of the paper *Automated fact checking vs peer review: five LLM methods compared using over 1,000
 editorial decisions* (Grégoire Mariéthoz, University of Lausanne).
